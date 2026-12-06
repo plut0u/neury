@@ -3,7 +3,7 @@ import json
 
 
 def main():
-    p = argparse.ArgumentParser(prog="python -m dreamcade")
+    p = argparse.ArgumentParser(prog="python -m neury")
     sub = p.add_subparsers(dest="cmd", required=True)
     c = sub.add_parser("collect")
     c.add_argument("--game", choices=["snake"], default="snake")

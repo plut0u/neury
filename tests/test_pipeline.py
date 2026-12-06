@@ -7,13 +7,13 @@ from unittest.mock import patch
 os.environ.setdefault("PYGAME_HIDE_SUPPORT_PROMPT", "1")
 import numpy as np
 import torch
-from dreamcade.data import Replay, SeedBank, collect
-from dreamcade.evaluation import connected, grid, locate
-from dreamcade.game import HEAD, PALETTE, Snake
-from dreamcade.model import generate, pixels
-from dreamcade.pilot import choose, ram_check, scaled_lr, write_toml
-from dreamcade.play import Player, keyboard
-from dreamcade.train import Trainer, config, generator, validation
+from neury.data import Replay, SeedBank, collect
+from neury.evaluation import connected, grid, locate
+from neury.game import HEAD, PALETTE, Snake
+from neury.model import generate, pixels
+from neury.pilot import choose, ram_check, scaled_lr, write_toml
+from neury.play import Player, keyboard
+from neury.train import Trainer, config, generator, validation
 
 
 class PipelineTests(unittest.TestCase):
@@ -106,7 +106,7 @@ class PipelineTests(unittest.TestCase):
             Snake, "step", side_effect=AssertionError("simulator leaked into play")
         ):
             sentinel = p.ctx.new_zeros((1, 3, 64, 64))
-            with patch("dreamcade.play.generate", return_value=sentinel):
+            with patch("neury.play.generate", return_value=sentinel):
                 self.assertTrue(
                     keyboard(pg, SimpleNamespace(type=pg.KEYDOWN, key=pg.K_DOWN), p)
                 )
@@ -117,7 +117,7 @@ class PipelineTests(unittest.TestCase):
             sentinel[:, :, :4, :4] = torch.tensor(
                 PALETTE[-1].astype(float) / 127.5 - 1
             )[:, None, None]
-            with patch("dreamcade.play.generate", return_value=sentinel):
+            with patch("neury.play.generate", return_value=sentinel):
                 p.advance()
                 self.assertTrue(p.pending_reset)
                 _, generated = p.advance()

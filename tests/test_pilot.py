@@ -7,9 +7,9 @@ from types import SimpleNamespace
 import unittest
 from unittest.mock import patch
 
-from dreamcade.data import write_json
-from dreamcade.pilot import sweep
-from dreamcade.train import config
+from neury.data import write_json
+from neury.pilot import sweep
+from neury.train import config
 
 
 class PilotTests(unittest.TestCase):
@@ -40,7 +40,7 @@ class PilotTests(unittest.TestCase):
 
         with (
             tempfile.TemporaryDirectory() as out,
-            patch("dreamcade.pilot.subprocess.Popen", Worker),
+            patch("neury.pilot.subprocess.Popen", Worker),
             patch("builtins.print"),
         ):
             c = config("configs/snake_h100.toml")

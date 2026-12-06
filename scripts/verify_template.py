@@ -9,7 +9,7 @@ query = '{ podTemplate(id: "runpod-torch-v280") { id name imageName isRunpod isP
 req = Request(
     "https://api.runpod.io/graphql",
     data=json.dumps({"query": query}).encode(),
-    headers={"Content-Type": "application/json", "User-Agent": "Dreamcade/0.1"},
+    headers={"Content-Type": "application/json", "User-Agent": "neury/0.1"},
 )
 with urlopen(req, timeout=15) as res:
     answer = json.load(res)

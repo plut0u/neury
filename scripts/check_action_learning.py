@@ -8,11 +8,11 @@ from pathlib import Path
 import numpy as np
 import torch
 
-from dreamcade.data import write_json
-from dreamcade.evaluation import grid, locate
-from dreamcade.game import Snake
-from dreamcade.model import UNet, edm_loss, generate, pixels
-from dreamcade.train import device_for, generator
+from neury.data import write_json
+from neury.evaluation import grid, locate
+from neury.game import Snake
+from neury.model import UNet, edm_loss, generate, pixels
+from neury.train import device_for, generator
 
 
 def main():

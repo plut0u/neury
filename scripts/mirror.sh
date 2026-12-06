@@ -4,7 +4,7 @@ set -eu
 : "${HOST:?Set HOST to the direct pod IP}" "${PORT:?Set PORT to the external SSH port}"
 dst="${1:-runs/downloads/snake}"
 mkdir -p "$dst"
-remote=/workspace/dreamcade/runs/snake/latest.pt
+remote=/workspace/neury/runs/snake/latest.pt
 while :; do
     digest=$(ssh -o BatchMode=yes -o ConnectTimeout=8 -p "$PORT" "root@$HOST" \
         "test -f '$remote' && sha256sum '$remote'" 2>/dev/null | awk '{print $1}')

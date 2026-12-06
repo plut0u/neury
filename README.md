@@ -1,48 +1,45 @@
 # neury
 
-neury predicts one 64×64 RGB Snake frame from the previous four frames and the player's next command. After a four-frame seed, the pygame window advances entirely through model predictions. The local smoke checkpoint demonstrates the loop. Steering quality needs separate evaluation.
+A playable Snake world model. A diffusion U-Net predicts the next 64×64 RGB frame from four previous frames and the player's action. After the initial seed, the pygame player feeds each prediction back into the model.
 
-## Try it on this Mac
+The model runs faster than the game's 8 Hz tick on an Apple M2. The small smoke checkpoint usually draws food and body segments, but it doesn't reliably steer or recognize collisions. [Benchmark and rollout measurements](docs/LOCAL_RESULTS.md)
 
-The Python module is still named `dreamcade`. Run the commands from the repo root. The local environment, full Snake dataset and smoke checkpoint are already built. On a clean checkout, create the environment first.
+## Run locally
+
+From the repository root, create a Python 3.12 environment and install the player. Data and checkpoints are generated locally.
 
 ```bash
 uv venv --python 3.12
+source .venv/bin/activate
 uv pip install -e '.[play]'
+python -m neury smoke
+python -m neury play --checkpoint runs/smoke/latest.pt
 ```
 
-On the prepared checkout, start the player.
+If you already have the smoke checkpoint and its matching dataset, skip the training command. Use the arrow keys to steer, **R** to reseed, and **Esc** to quit. A predicted magenta corner marks a terminal frame and triggers a new seed.
+
+## Collect and evaluate
 
 ```bash
-.venv/bin/python -m dreamcade play --device mps --checkpoint runs/smoke/latest.pt
+python -m neury collect --board-size 8 --frames 200000 --out data/snake
+python -m neury inspect --data data/snake
+python -m neury evaluate --checkpoint runs/smoke/latest.pt --clips 32
+python -m neury bench --device mps --moves 200
+python -m unittest discover -s tests -v
 ```
 
-Use the arrow keys to steer, **R** to draw a new held-out seed, and **Esc** to quit. The window advances at up to 8 generated moves per second and shows actual generated FPS. On a predicted terminal marker it displays the terminal frame, clears both histories, and reseeds. If a weak model misses a collision or loses the snake, press R. There is no simulator fallback or palette correction of generated frames.
+The collector writes complete episodes to compressed NumPy shards in an empty output directory. Board sizes from 4 to 32 render at the same 64×64 resolution. The inspector checks shard hashes and writes a real episode to `data/snake/replay.gif`. To train the smoke model on part of this collection, run the collector before `smoke` on a fresh checkout.
 
-## Reproduce the milestones
+Each episode has one more frame than action. Action `t` takes frame `t` to frame `t+1`, including when Snake ignores a reversal. Train, validation, and test windows come from separate episodes. The evaluator tests three actions from the same starting frames and diffusion noise, then checks whether the predicted head moves to the correct cell.
 
-| Task | Command from the repo root |
-|---|---|
-| Run unit and integration tests | `.venv/bin/python -m unittest discover -s tests -v` |
-| Collect Snake locally | `.venv/bin/python -m dreamcade collect --board-size 8 --frames 200000 --out data/snake` |
-| Inspect counts and write a replay GIF | `.venv/bin/python -m dreamcade inspect --data data/snake` |
-| Train the tiny model and test a midway reload | `.venv/bin/python -m dreamcade smoke --device auto` |
-| Run a short CPU check in a separate directory | `.venv/bin/python -m dreamcade smoke --device cpu --steps 6 --out runs/cpu-check` |
-| Continue an existing smoke checkpoint to a total update count | `.venv/bin/python -m dreamcade smoke --resume runs/smoke/latest.pt --steps 4200` |
-| Check fixed-seed action branches and long rollouts | `.venv/bin/python -m dreamcade evaluate --checkpoint runs/smoke/latest.pt --clips 32` |
-| Benchmark the production model at batch one | `.venv/bin/python -m dreamcade bench --device mps --moves 200` |
+## Training
 
-The collector requires an empty destination. Use `--out data/snake-12 --board-size 12` to try another board without overwriting this one. The renderer accepts sizes 4–32 and always outputs 64×64 RGB. Smoke training copies one complete production shard into its own dataset. If no production dataset exists, smoke generates a small standalone set. Training refuses to overwrite an existing checkpoint without `--resume`. Use `--out runs/another-smoke` for a fresh experiment. Validation loss, throughput and GIF names are in the run's `metrics.jsonl`. The `latest.pt` file loads on CPU, MPS and CUDA. Use checkpoints from trusted sources.
+The U-Net uses EDM preconditioning, action embeddings, and noise augmentation on the four context frames. Sampling takes three Euler steps per move. See [DIAMOND](https://github.com/eloialonso/diamond) and [GameNGen](https://gamengen.github.io/) for the model designs that informed this implementation.
 
-## Data and model
+Presets are in [configs/](configs/). Each run writes losses to `metrics.jsonl`, side-by-side rollout GIFs, and a resumable `latest.pt`. This command continues the smoke run to 5,000 total updates.
 
-* **Game.** The mint head moves one cell per action. Green cells form the body and amber is food. A 4×4 magenta corner indicates a collision or a full-board win. An attempted reversal keeps the previous direction. Entering a departing tail cell is legal.
-* **Data.** Each compressed shard holds complete episodes. `frames` is uint8 NHWC. `actions` records the requested action and `dones` marks terminal transitions. `offsets` indexes frames. For zero-based episode `i`, its transition arrays begin at `offsets[i] - i`. An episode with T actions has T+1 frames. A seeded 90/5/5 split assigns eligible episodes before creating training windows. The last action in each four-action window causes the target frame.
-* **Denoiser.** The 683,299-parameter production U-Net uses widths 32/64/96, residual blocks, skip connections, action embeddings and adaptive GroupNorm. Four stacked RGB frames plus the noisy target give 15 input channels. Training uses EDM preconditioning, independent Gaussian context corruption with an embedded corruption level, weighted denoising loss, AdamW and EMA. Sampling uses three first-order Euler denoiser evaluations. The smoke preset has 47,419 parameters. The design draws on [DIAMOND](https://github.com/eloialonso/diamond) and [GameNGen](https://gamengen.github.io/).
-* **Evaluation.** The evaluator branches left, straight and right from identical safe contexts with shared diffusion noise. It computes foreground IoU on non-respawn transitions and compares with copying the last frame. It rolls out without reseeds for 32 moves on held-out safe trajectories, checking head movement, food and connected body cells. Separate true-terminal and live samples measure missed and false reseeds. The counters in `diagnostics.json` show sample sizes. Clips may overlap within the same episode. Manual play decides playability.
+```bash
+python -m neury smoke --resume runs/smoke/latest.pt --steps 5000
+```
 
-## H100 check-in
-
-Follow the [RunPod setup, pilot, training and recovery commands](docs/RUNPOD.md) only after approval. The upload is built locally with `.venv/bin/python scripts/bundle.py`. The pilot compares eager and compiled H100 training with batches 256, 512 and 1024, all reading unpacked device-resident replay. No H100 timing or quality claim has been measured locally.
-
-The [implementation plan](PLAN.md) records milestones, risks, diagnostic targets and the budget. [Local verification results](docs/LOCAL_RESULTS.md) distinguish measured M2 performance from H100 estimates. Atari is deferred until manual Snake play is satisfactory.
+For GPU training, see the [single-H100 setup and benchmark commands](docs/RUNPOD.md).

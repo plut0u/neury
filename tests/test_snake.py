@@ -2,8 +2,8 @@ import tempfile
 import unittest
 from pathlib import Path
 import numpy as np
-from dreamcade.data import collect
-from dreamcade.game import Snake, terminal
+from neury.data import collect
+from neury.game import Snake, terminal
 
 
 class GameTest(unittest.TestCase):

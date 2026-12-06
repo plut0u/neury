@@ -140,7 +140,7 @@ def sweep(a, c):
         args = [
             sys.executable,
             "-m",
-            "dreamcade",
+            "neury",
             "trial",
             "--config",
             str(out / "base.toml"),

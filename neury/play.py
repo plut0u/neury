@@ -127,7 +127,7 @@ def benchmark(pg, win, font, c, seeds, d, moves):
             if p.pending_reset:
                 p.reseed()
             img, _ = p.advance(i % 4)
-            draw(pg, win, font, img, "Dreamcade   |   Measuring generated FPS")
+            draw(pg, win, font, img, "neury   |   Measuring generated FPS")
             sync(d)
             if i >= 10:
                 timings.append(time.perf_counter() - start)
@@ -166,7 +166,7 @@ def command(a):
     pg.font.init()
     try:
         win = pg.display.set_mode((512, 544))
-        pg.display.set_caption("Dreamcade · Snake")
+        pg.display.set_caption("neury · Snake")
         font = pg.font.Font(None, 22)
         if pk:
             net = UNet(pk["config"]["widths"]).to(d)

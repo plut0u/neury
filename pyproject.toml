@@ -3,7 +3,7 @@ requires = ["setuptools>=68"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "dreamcade"
+name = "neury"
 version = "0.1.0"
 requires-python = ">=3.11"
 dependencies = ["numpy>=1.26,<3", "torch==2.8.0", "Pillow>=10,<13"]
@@ -12,4 +12,4 @@ dependencies = ["numpy>=1.26,<3", "torch==2.8.0", "Pillow>=10,<13"]
 play = ["pygame==2.6.1"]
 
 [tool.setuptools]
-packages = ["dreamcade"]
+packages = ["neury"]
