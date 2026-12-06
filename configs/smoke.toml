@@ -1,0 +1,14 @@
+data = "data/smoke_subset"
+out = "runs/smoke"
+widths = [8, 16, 24]
+batch = 8
+lr = 0.001
+steps = 4096
+save_every = 256
+save_seconds = 300
+eval_every = 512
+log_every = 50
+seed = 31415
+compile = false
+ema = 0.95
+context_noise = 0.20

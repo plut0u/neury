@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+data/
+runs/
+*.tgz
+.DS_Store
+
+.ruff_cache/
