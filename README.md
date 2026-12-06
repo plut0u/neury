@@ -18,6 +18,8 @@ python -m neury play --checkpoint runs/smoke/latest.pt
 
 If you already have the smoke checkpoint and its matching dataset, skip the training command. Use the arrow keys to steer, **R** to reseed, and **Esc** to quit. A predicted magenta corner marks a terminal frame and triggers a new seed.
 
+After a food pickup, the player expects one new food cell outside the grown snake. If a prediction fails that check, it samples the same move again, up to two extra times. It uses the last prediction if all attempts fail. Pass `--respawn-retries 1` to allow one retry or `--respawn-retries 0` to use the first prediction every time. Training and baseline evaluation always use the original sampler.
+
 ## Collect and evaluate
 
 ```bash

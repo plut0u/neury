@@ -5,7 +5,8 @@ import time
 import numpy as np
 import torch
 from .data import SeedBank, write_json
-from .game import HEAD, PALETTE, terminal
+from .evaluation import direction, grid, locate
+from .game import BODY, DIR, FOOD, HEAD, PALETTE, terminal
 from .model import UNet, append_frame, generate, pixels
 from .train import amp, config, device_for, generator, load, sync
 
@@ -23,8 +24,34 @@ def current_direction(frames):
     )
 
 
+def food_cell(board):
+    cells = np.argwhere(board == FOOD)
+    return tuple(cells[0]) if len(cells) == 1 else None
+
+
+def pickup_occupancy(previous, current, action):
+    """Cells unavailable for respawn if this move reaches the visible food."""
+    head = locate(current)
+    facing = direction(locate(previous), head)
+    if facing is None:
+        return None
+    dy, dx = DIR[facing if action == (facing + 2) % 4 else action]
+    target = (head[0] + dy, head[1] + dx)
+    if target != food_cell(current):
+        return None
+    # The tail stays in place on growth. A full board ends the game without food.
+    occupied = (current == BODY) | (current == HEAD)
+    occupied[target] = True
+    return None if occupied.all() else occupied
+
+
 class Player:
-    def __init__(self, net, seeds, device, seed=90):
+    def __init__(self, net, seeds, device, seed=90, *, board_size=8, respawn_retries=2):
+        if respawn_retries not in (0, 1, 2):
+            raise ValueError("respawn_retries must be 0, 1, or 2")
+        self.board_size = board_size
+        self.respawn_retries = respawn_retries
+        self.retry_rng = generator(device, seed + 1) if respawn_retries else None
         self.net, self.seeds, self.device = net.eval(), seeds, device
         self.rng, self.choices = generator(device, seed), np.random.default_rng(seed)
         self.seed_id = -1
@@ -45,6 +72,9 @@ class Player:
         self.action = current_direction(frames)
         self.pending_reset = False
         self.image = frames[-1]
+        if self.respawn_retries:
+            self.previous_grid = grid(frames[-2], self.board_size)
+            self.current_grid = grid(frames[-1], self.board_size)
         return self.image
 
     @torch.inference_mode()
@@ -56,9 +86,24 @@ class Player:
         actions = torch.cat([self.hist, self.hist.new_full((1, 1), self.action)], dim=1)
         with amp(self.device):
             pred = generate(self.net, self.ctx, actions, self.rng)
+            image = pixels(pred)[0]
+            if self.respawn_retries:
+                occupied = pickup_occupancy(
+                    self.previous_grid, self.current_grid, self.action
+                )
+                board = grid(image, self.board_size)
+                if occupied is not None:
+                    for _ in range(self.respawn_retries):
+                        food = food_cell(board)
+                        if food is not None and not occupied[food]:
+                            break
+                        pred = generate(self.net, self.ctx, actions, self.retry_rng)
+                        image = pixels(pred)[0]
+                        board = grid(image, self.board_size)
+                self.previous_grid, self.current_grid = self.current_grid, board
         self.ctx = append_frame(self.ctx, pred)
         self.hist = actions[:, 1:]
-        self.image = pixels(pred)[0]
+        self.image = image
         self.pending_reset = terminal(self.image)
         return self.image, True
 
@@ -117,7 +162,7 @@ def benchmark(pg, win, font, c, seeds, d, moves):
     rows = []
     for widths in [c["widths"], [24, 48, 72]]:
         torch.manual_seed(c["seed"])
-        p = Player(UNet(widths).to(d), seeds, d)
+        p = Player(UNet(widths).to(d), seeds, d, respawn_retries=0)
         timings = []
         # No tick/sleep. Include frame download, terminal check, SDL blit and flip.
         for i in range(moves + 10):
@@ -171,7 +216,14 @@ def command(a):
         if pk:
             net = UNet(pk["config"]["widths"]).to(d)
             net.load_state_dict(pk["ema"])
-            interactive(pg, win, font, Player(net, bank.seeds, d))
+            player = Player(
+                net,
+                bank.seeds,
+                d,
+                board_size=pk["board_size"],
+                respawn_retries=a.respawn_retries,
+            )
+            interactive(pg, win, font, player)
         else:
             report = benchmark(pg, win, font, c, bank.seeds, d, a.moves)
             out = Path(a.out or "runs/bench")

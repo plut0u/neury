@@ -40,6 +40,14 @@ def main():
             t.add_argument("--out")
         if name in ("play", "evaluate"):
             t.add_argument("--checkpoint", required=True)
+        if name == "play":
+            t.add_argument(
+                "--respawn-retries",
+                type=int,
+                choices=(0, 1, 2),
+                default=2,
+                help="extra draws for invalid food after a pickup (default: 2; 0 disables retries)",
+            )
         if name in ("smoke", "train"):
             t.add_argument("--steps", type=int)
             t.add_argument("--resume")
