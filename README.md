@@ -1,10 +1,10 @@
-# Dreamcade
+# neury
 
-Dreamcade predicts one 64×64 RGB Snake frame from the previous four frames and the player's next command. After a four-frame seed, the pygame window advances entirely through model predictions. The local smoke checkpoint demonstrates the loop. Steering quality needs separate evaluation.
+neury predicts one 64×64 RGB Snake frame from the previous four frames and the player's next command. After a four-frame seed, the pygame window advances entirely through model predictions. The local smoke checkpoint demonstrates the loop. Steering quality needs separate evaluation.
 
 ## Try it on this Mac
 
-Run from the repo root. The local environment, full Snake dataset and smoke checkpoint are already built. On a clean checkout, create the environment first.
+The Python module is still named `dreamcade`. Run the commands from the repo root. The local environment, full Snake dataset and smoke checkpoint are already built. On a clean checkout, create the environment first.
 
 ```bash
 uv venv --python 3.12
