@@ -1,0 +1,468 @@
+{
+  "checkpoint": {
+    "utc": "2026-12-07T05:40:44.351307+00:00",
+    "phase": "main",
+    "step": 244768,
+    "targets": 62660608,
+    "checkpoint_sha256": "c0f07ce0f9adb831005c4d2d0fb1a9c486ed8634ae767b2c89d25d3b559538e5",
+    "files": 251,
+    "logs": 29,
+    "archived_remote_checkpoints": 247,
+    "dataset_sha256": "446478370b672b217ef0195942ca31ca4001b7bd8de6b3142e8ccb03a75cb595"
+  },
+  "case_sha256": "01fa8294e73725df4c1cc45526bbc0bf260e7658b0a2d939a61fc158902a11b4",
+  "split": "test",
+  "steps": 3,
+  "retries": 0,
+  "ordinary": {
+    "model": {
+      "n": 1024,
+      "ball_accuracy": 0.9736328125,
+      "paddle_accuracy": 0.998046875,
+      "brick_board_accuracy": 0.99609375,
+      "removal_f1": 0.8181818181818182,
+      "counts": {
+        "ball": 997,
+        "visible": 1024,
+        "paddle": 1022,
+        "board": 1020,
+        "tp": 9,
+        "fp": 0,
+        "fn": 4,
+        "missing_ball": 11,
+        "duplicate_ball": 5,
+        "missing_paddle": 0,
+        "duplicate_paddle": 0
+      }
+    },
+    "copy_last": {
+      "n": 1024,
+      "ball_accuracy": 0.0029296875,
+      "paddle_accuracy": 0.57421875,
+      "brick_board_accuracy": 0.9873046875,
+      "removal_f1": 0.0,
+      "counts": {
+        "ball": 3,
+        "visible": 1024,
+        "paddle": 588,
+        "board": 1011,
+        "tp": 0,
+        "fp": 0,
+        "fn": 13,
+        "missing_ball": 2,
+        "duplicate_ball": 0,
+        "missing_paddle": 0,
+        "duplicate_paddle": 0
+      }
+    },
+    "simulator": {
+      "n": 1024,
+      "ball_accuracy": 0.9951171875,
+      "paddle_accuracy": 1.0,
+      "brick_board_accuracy": 1.0,
+      "removal_f1": 1.0,
+      "counts": {
+        "ball": 1019,
+        "visible": 1024,
+        "paddle": 1024,
+        "board": 1024,
+        "tp": 13,
+        "fp": 0,
+        "fn": 0,
+        "missing_ball": 5,
+        "duplicate_ball": 0,
+        "missing_paddle": 0,
+        "duplicate_paddle": 0
+      }
+    },
+    "action_shuffle": {
+      "n": 1024,
+      "ball_accuracy": 0.970703125,
+      "paddle_accuracy": 0.5615234375,
+      "brick_board_accuracy": 0.9970703125,
+      "removal_f1": 0.8695652173913043,
+      "counts": {
+        "ball": 994,
+        "visible": 1024,
+        "paddle": 575,
+        "board": 1021,
+        "tp": 10,
+        "fp": 0,
+        "fn": 3,
+        "missing_ball": 15,
+        "duplicate_ball": 4,
+        "missing_paddle": 0,
+        "duplicate_paddle": 0
+      }
+    }
+  },
+  "removals": {
+    "model": {
+      "n": 180,
+      "ball_accuracy": 0.9444444444444444,
+      "paddle_accuracy": 1.0,
+      "brick_board_accuracy": 0.7833333333333333,
+      "removal_f1": 0.8676923076923077,
+      "counts": {
+        "ball": 170,
+        "visible": 180,
+        "paddle": 180,
+        "board": 141,
+        "tp": 141,
+        "fp": 4,
+        "fn": 39,
+        "missing_ball": 2,
+        "duplicate_ball": 7,
+        "missing_paddle": 0,
+        "duplicate_paddle": 0
+      }
+    },
+    "copy_last": {
+      "n": 180,
+      "ball_accuracy": 0.06666666666666667,
+      "paddle_accuracy": 0.6444444444444445,
+      "brick_board_accuracy": 0.0,
+      "removal_f1": 0.0,
+      "counts": {
+        "ball": 12,
+        "visible": 180,
+        "paddle": 116,
+        "board": 0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 180,
+        "missing_ball": 0,
+        "duplicate_ball": 0,
+        "missing_paddle": 0,
+        "duplicate_paddle": 0
+      }
+    },
+    "simulator": {
+      "n": 180,
+      "ball_accuracy": 1.0,
+      "paddle_accuracy": 1.0,
+      "brick_board_accuracy": 1.0,
+      "removal_f1": 1.0,
+      "counts": {
+        "ball": 180,
+        "visible": 180,
+        "paddle": 180,
+        "board": 180,
+        "tp": 180,
+        "fp": 0,
+        "fn": 0,
+        "missing_ball": 0,
+        "duplicate_ball": 0,
+        "missing_paddle": 0,
+        "duplicate_paddle": 0
+      }
+    }
+  },
+  "rollout": {
+    "n": 96,
+    "horizon": 32,
+    "valid_through_32": 0.46875,
+    "tracked_through_32": 0.3125,
+    "sim_valid_through_32": 0.7916666666666666
+  },
+  "thresholds": {
+    "ball": true,
+    "paddle": true,
+    "bricks": true,
+    "removal": true,
+    "rollout": false
+  },
+  "diagnostics": {
+    "life_loss": {
+      "model": {
+        "n": 64,
+        "ball_accuracy": 0.631578947368421,
+        "paddle_accuracy": 0.953125,
+        "brick_board_accuracy": 1.0,
+        "removal_f1": null,
+        "counts": {
+          "ball": 24,
+          "visible": 38,
+          "paddle": 61,
+          "board": 64,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "missing_ball": 40,
+          "duplicate_ball": 0,
+          "missing_paddle": 0,
+          "duplicate_paddle": 0
+        }
+      },
+      "copy_last": {
+        "n": 64,
+        "ball_accuracy": 0.0,
+        "paddle_accuracy": 0.625,
+        "brick_board_accuracy": 1.0,
+        "removal_f1": null,
+        "counts": {
+          "ball": 0,
+          "visible": 38,
+          "paddle": 40,
+          "board": 64,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "missing_ball": 40,
+          "duplicate_ball": 0,
+          "missing_paddle": 0,
+          "duplicate_paddle": 0
+        }
+      },
+      "simulator": {
+        "n": 64,
+        "ball_accuracy": 1.0,
+        "paddle_accuracy": 1.0,
+        "brick_board_accuracy": 1.0,
+        "removal_f1": null,
+        "counts": {
+          "ball": 38,
+          "visible": 38,
+          "paddle": 64,
+          "board": 64,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "missing_ball": 26,
+          "duplicate_ball": 0,
+          "missing_paddle": 0,
+          "duplicate_paddle": 0
+        }
+      }
+    },
+    "relaunch": {
+      "model": {
+        "n": 64,
+        "ball_accuracy": 0.796875,
+        "paddle_accuracy": 0.921875,
+        "brick_board_accuracy": 1.0,
+        "removal_f1": null,
+        "counts": {
+          "ball": 51,
+          "visible": 64,
+          "paddle": 59,
+          "board": 64,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "missing_ball": 13,
+          "duplicate_ball": 0,
+          "missing_paddle": 0,
+          "duplicate_paddle": 0
+        }
+      },
+      "copy_last": {
+        "n": 64,
+        "ball_accuracy": 0.0,
+        "paddle_accuracy": 0.6875,
+        "brick_board_accuracy": 1.0,
+        "removal_f1": null,
+        "counts": {
+          "ball": 0,
+          "visible": 64,
+          "paddle": 44,
+          "board": 64,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "missing_ball": 13,
+          "duplicate_ball": 0,
+          "missing_paddle": 0,
+          "duplicate_paddle": 0
+        }
+      },
+      "simulator": {
+        "n": 64,
+        "ball_accuracy": 1.0,
+        "paddle_accuracy": 1.0,
+        "brick_board_accuracy": 1.0,
+        "removal_f1": null,
+        "counts": {
+          "ball": 64,
+          "visible": 64,
+          "paddle": 64,
+          "board": 64,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "missing_ball": 0,
+          "duplicate_ball": 0,
+          "missing_paddle": 0,
+          "duplicate_paddle": 0
+        }
+      }
+    },
+    "terminal": {
+      "model": {
+        "n": 18,
+        "ball_accuracy": null,
+        "paddle_accuracy": 0.7222222222222222,
+        "brick_board_accuracy": 1.0,
+        "removal_f1": null,
+        "counts": {
+          "ball": 0,
+          "visible": 0,
+          "paddle": 13,
+          "board": 18,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "missing_ball": 18,
+          "duplicate_ball": 0,
+          "missing_paddle": 0,
+          "duplicate_paddle": 0
+        }
+      },
+      "copy_last": {
+        "n": 18,
+        "ball_accuracy": null,
+        "paddle_accuracy": 0.5,
+        "brick_board_accuracy": 1.0,
+        "removal_f1": null,
+        "counts": {
+          "ball": 0,
+          "visible": 0,
+          "paddle": 9,
+          "board": 18,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "missing_ball": 18,
+          "duplicate_ball": 0,
+          "missing_paddle": 0,
+          "duplicate_paddle": 0
+        }
+      },
+      "simulator": {
+        "n": 18,
+        "ball_accuracy": null,
+        "paddle_accuracy": 1.0,
+        "brick_board_accuracy": 1.0,
+        "removal_f1": null,
+        "counts": {
+          "ball": 0,
+          "visible": 0,
+          "paddle": 18,
+          "board": 18,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "missing_ball": 18,
+          "duplicate_ball": 0,
+          "missing_paddle": 0,
+          "duplicate_paddle": 0
+        }
+      }
+    },
+    "above_wall_diagnostic": {
+      "model": {
+        "n": 0,
+        "ball_accuracy": null,
+        "paddle_accuracy": null,
+        "brick_board_accuracy": null,
+        "removal_f1": null
+      },
+      "copy_last": {
+        "n": 0,
+        "ball_accuracy": null,
+        "paddle_accuracy": null,
+        "brick_board_accuracy": null,
+        "removal_f1": null
+      },
+      "simulator": {
+        "n": 0,
+        "ball_accuracy": null,
+        "paddle_accuracy": null,
+        "brick_board_accuracy": null,
+        "removal_f1": null
+      }
+    },
+    "above_wall_calibration_only": {
+      "model": {
+        "n": 32,
+        "ball_accuracy": 0.25,
+        "paddle_accuracy": 1.0,
+        "brick_board_accuracy": 0.90625,
+        "removal_f1": 0.7692307692307693,
+        "counts": {
+          "ball": 8,
+          "visible": 32,
+          "paddle": 32,
+          "board": 29,
+          "tp": 5,
+          "fp": 1,
+          "fn": 2,
+          "missing_ball": 15,
+          "duplicate_ball": 1,
+          "missing_paddle": 0,
+          "duplicate_paddle": 0
+        }
+      },
+      "copy_last": {
+        "n": 32,
+        "ball_accuracy": 0.0,
+        "paddle_accuracy": 0.71875,
+        "brick_board_accuracy": 0.78125,
+        "removal_f1": 0.0,
+        "counts": {
+          "ball": 0,
+          "visible": 32,
+          "paddle": 23,
+          "board": 25,
+          "tp": 0,
+          "fp": 0,
+          "fn": 7,
+          "missing_ball": 5,
+          "duplicate_ball": 0,
+          "missing_paddle": 0,
+          "duplicate_paddle": 0
+        }
+      },
+      "simulator": {
+        "n": 32,
+        "ball_accuracy": 1.0,
+        "paddle_accuracy": 1.0,
+        "brick_board_accuracy": 1.0,
+        "removal_f1": 1.0,
+        "counts": {
+          "ball": 32,
+          "visible": 32,
+          "paddle": 32,
+          "board": 32,
+          "tp": 7,
+          "fp": 0,
+          "fn": 0,
+          "missing_ball": 0,
+          "duplicate_ball": 0,
+          "missing_paddle": 0,
+          "duplicate_paddle": 0
+        }
+      }
+    }
+  },
+  "first_invalid_move_reason": {
+    "model": {
+      "valid": 45,
+      "missing ball": 37,
+      "ball entered brick band or above": 4,
+      "multiple ball candidates": 8,
+      "previous frame ambiguous": 1,
+      "ball jumped": 1
+    },
+    "simulator": {
+      "valid": 76,
+      "missing ball": 17,
+      "ball entered brick band or above": 2,
+      "previous frame ambiguous": 1
+    }
+  },
+  "model_valid_among_simulator_valid": {
+    "n": 76,
+    "valid": 43
+  }
+}

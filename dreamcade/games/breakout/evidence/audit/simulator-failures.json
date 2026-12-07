@@ -1,0 +1,562 @@
+[
+  {
+    "start": 20154,
+    "original_failure_move": 13,
+    "inspected_move": 13,
+    "episode": 23,
+    "episode_seed": 7236,
+    "episode_seed_frame": 199,
+    "episode_frame": 212,
+    "ale_frame": 848,
+    "flags": {
+      "life_loss": 0,
+      "relaunch": 0,
+      "launch": 0,
+      "dones": 0
+    },
+    "moves_to_next_life_loss": 78,
+    "native_ball": [
+      49,
+      188
+    ],
+    "ram_xy": [
+      41,
+      80
+    ],
+    "cause": "Paddle tip lost in crop",
+    "evidence": "The isolated two-pixel tip lies on discarded native line 188",
+    "corrected_first_failure": 13
+  },
+  {
+    "start": 20422,
+    "original_failure_move": 4,
+    "inspected_move": 4,
+    "episode": 23,
+    "episode_seed": 7236,
+    "episode_seed_frame": 467,
+    "episode_frame": 471,
+    "ale_frame": 1884,
+    "flags": {
+      "life_loss": 0,
+      "relaunch": 0,
+      "launch": 0,
+      "dones": 0
+    },
+    "moves_to_next_life_loss": 149,
+    "native_ball": [
+      64,
+      188
+    ],
+    "ram_xy": [
+      56,
+      80
+    ],
+    "cause": "Paddle tip lost in crop",
+    "evidence": "The isolated two-pixel tip lies on discarded native line 188",
+    "corrected_first_failure": 4
+  },
+  {
+    "start": 22487,
+    "original_failure_move": 9,
+    "inspected_move": 9,
+    "episode": 24,
+    "episode_seed": 7237,
+    "episode_seed_frame": 100,
+    "episode_frame": 109,
+    "ale_frame": 436,
+    "flags": {
+      "life_loss": 0,
+      "relaunch": 0,
+      "launch": 0,
+      "dones": 0
+    },
+    "moves_to_next_life_loss": 85,
+    "native_ball": [
+      6,
+      177
+    ],
+    "ram_xy": [
+      -2,
+      74
+    ],
+    "cause": "Outside side crop",
+    "evidence": "Both columns fall outside the stored crop at RAM x=-2",
+    "corrected_first_failure": 9
+  },
+  {
+    "start": 22495,
+    "original_failure_move": 1,
+    "inspected_move": 1,
+    "episode": 24,
+    "episode_seed": 7237,
+    "episode_seed_frame": 108,
+    "episode_frame": 109,
+    "ale_frame": 436,
+    "flags": {
+      "life_loss": 0,
+      "relaunch": 0,
+      "launch": 0,
+      "dones": 0
+    },
+    "moves_to_next_life_loss": 85,
+    "native_ball": [
+      6,
+      177
+    ],
+    "ram_xy": [
+      -2,
+      74
+    ],
+    "cause": "Outside side crop",
+    "evidence": "Both columns fall outside the stored crop at RAM x=-2",
+    "corrected_first_failure": 1
+  },
+  {
+    "start": 23379,
+    "original_failure_move": 15,
+    "inspected_move": 15,
+    "episode": 24,
+    "episode_seed": 7237,
+    "episode_seed_frame": 992,
+    "episode_frame": 1007,
+    "ale_frame": 4028,
+    "flags": {
+      "life_loss": 0,
+      "relaunch": 0,
+      "launch": 0,
+      "dones": 0
+    },
+    "moves_to_next_life_loss": 56,
+    "native_ball": [
+      63,
+      189
+    ],
+    "ram_xy": [
+      55,
+      80
+    ],
+    "cause": "Fully inside paddle",
+    "evidence": "Uniform red paddle x=54..69",
+    "corrected_first_failure": 15
+  },
+  {
+    "start": 47607,
+    "original_failure_move": 20,
+    "inspected_move": 20,
+    "episode": 55,
+    "episode_seed": 7268,
+    "episode_seed_frame": 347,
+    "episode_frame": 367,
+    "ale_frame": 1468,
+    "flags": {
+      "life_loss": 0,
+      "relaunch": 0,
+      "launch": 0,
+      "dones": 0
+    },
+    "moves_to_next_life_loss": 200,
+    "native_ball": [
+      9,
+      189
+    ],
+    "ram_xy": [
+      1,
+      80
+    ],
+    "cause": "Fully inside paddle",
+    "evidence": "Uniform red paddle x=0..15",
+    "corrected_first_failure": 20
+  },
+  {
+    "start": 49983,
+    "original_failure_move": 15,
+    "inspected_move": 15,
+    "episode": 56,
+    "episode_seed": 7269,
+    "episode_seed_frame": 490,
+    "episode_frame": 505,
+    "ale_frame": 2020,
+    "flags": {
+      "life_loss": 0,
+      "relaunch": 0,
+      "launch": 0,
+      "dones": 0
+    },
+    "moves_to_next_life_loss": 306,
+    "native_ball": [
+      6,
+      100
+    ],
+    "ram_xy": [
+      -2,
+      36
+    ],
+    "cause": "Outside side crop",
+    "evidence": "Both columns fall outside the stored crop at RAM x=-2",
+    "corrected_first_failure": 15
+  },
+  {
+    "start": 50001,
+    "original_failure_move": 21,
+    "inspected_move": 21,
+    "episode": 56,
+    "episode_seed": 7269,
+    "episode_seed_frame": 508,
+    "episode_frame": 529,
+    "ale_frame": 2116,
+    "flags": {
+      "life_loss": 0,
+      "relaunch": 0,
+      "launch": 0,
+      "dones": 0
+    },
+    "moves_to_next_life_loss": 282,
+    "native_ball": [
+      106,
+      188
+    ],
+    "ram_xy": [
+      98,
+      80
+    ],
+    "cause": "Joined to paddle edge",
+    "evidence": "A discarded tip on line 188 leaves one 17-column red run",
+    "corrected_first_failure": 21
+  },
+  {
+    "start": 50106,
+    "original_failure_move": 18,
+    "inspected_move": 18,
+    "episode": 56,
+    "episode_seed": 7269,
+    "episode_seed_frame": 613,
+    "episode_frame": 631,
+    "ale_frame": 2524,
+    "flags": {
+      "life_loss": 0,
+      "relaunch": 0,
+      "launch": 0,
+      "dones": 0
+    },
+    "moves_to_next_life_loss": 180,
+    "native_ball": [
+      6,
+      154
+    ],
+    "ram_xy": [
+      -2,
+      63
+    ],
+    "cause": "Outside side crop",
+    "evidence": "Both columns fall outside the stored crop at RAM x=-2",
+    "corrected_first_failure": 18
+  },
+  {
+    "start": 63295,
+    "original_failure_move": 20,
+    "inspected_move": 20,
+    "episode": 69,
+    "episode_seed": 7282,
+    "episode_seed_frame": 220,
+    "episode_frame": 240,
+    "ale_frame": 960,
+    "flags": {
+      "life_loss": 0,
+      "relaunch": 0,
+      "launch": 0,
+      "dones": 0
+    },
+    "moves_to_next_life_loss": 198,
+    "native_ball": [
+      58,
+      188
+    ],
+    "ram_xy": [
+      50,
+      80
+    ],
+    "cause": "Paddle tip lost in crop",
+    "evidence": "The isolated two-pixel tip lies on discarded native line 188",
+    "corrected_first_failure": 20
+  },
+  {
+    "start": 63298,
+    "original_failure_move": 17,
+    "inspected_move": 17,
+    "episode": 69,
+    "episode_seed": 7282,
+    "episode_seed_frame": 223,
+    "episode_frame": 240,
+    "ale_frame": 960,
+    "flags": {
+      "life_loss": 0,
+      "relaunch": 0,
+      "launch": 0,
+      "dones": 0
+    },
+    "moves_to_next_life_loss": 198,
+    "native_ball": [
+      58,
+      188
+    ],
+    "ram_xy": [
+      50,
+      80
+    ],
+    "cause": "Paddle tip lost in crop",
+    "evidence": "The isolated two-pixel tip lies on discarded native line 188",
+    "corrected_first_failure": 17
+  },
+  {
+    "start": 63399,
+    "original_failure_move": 11,
+    "inspected_move": 11,
+    "episode": 69,
+    "episode_seed": 7282,
+    "episode_seed_frame": 324,
+    "episode_frame": 335,
+    "ale_frame": 1340,
+    "flags": {
+      "life_loss": 0,
+      "relaunch": 0,
+      "launch": 0,
+      "dones": 0
+    },
+    "moves_to_next_life_loss": 103,
+    "native_ball": [
+      70,
+      188
+    ],
+    "ram_xy": [
+      62,
+      80
+    ],
+    "cause": "Paddle tip lost in crop",
+    "evidence": "The isolated two-pixel tip lies on discarded native line 188",
+    "corrected_first_failure": 11
+  },
+  {
+    "start": 64107,
+    "original_failure_move": 22,
+    "inspected_move": 22,
+    "episode": 69,
+    "episode_seed": 7282,
+    "episode_seed_frame": 1032,
+    "episode_frame": 1054,
+    "ale_frame": 4216,
+    "flags": {
+      "life_loss": 0,
+      "relaunch": 0,
+      "launch": 0,
+      "dones": 0
+    },
+    "moves_to_next_life_loss": 44,
+    "native_ball": [
+      6,
+      136
+    ],
+    "ram_xy": [
+      -2,
+      54
+    ],
+    "cause": "Outside side crop",
+    "evidence": "Both columns fall outside the stored crop at RAM x=-2",
+    "corrected_first_failure": 22
+  },
+  {
+    "start": 104975,
+    "original_failure_move": 19,
+    "inspected_move": 19,
+    "episode": 127,
+    "episode_seed": 7340,
+    "episode_seed_frame": 584,
+    "episode_frame": 603,
+    "ale_frame": 2412,
+    "flags": {
+      "life_loss": 0,
+      "relaunch": 0,
+      "launch": 0,
+      "dones": 0
+    },
+    "moves_to_next_life_loss": 216,
+    "native_ball": [
+      73,
+      92
+    ],
+    "ram_xy": [
+      65,
+      32
+    ],
+    "cause": "Brick seam anchor",
+    "evidence": "Blue row 31 touches the red body on rows 32\u201333",
+    "corrected_first_failure": null
+  },
+  {
+    "start": 105155,
+    "original_failure_move": 23,
+    "inspected_move": 23,
+    "episode": 127,
+    "episode_seed": 7340,
+    "episode_seed_frame": 764,
+    "episode_frame": 787,
+    "ale_frame": 3148,
+    "flags": {
+      "life_loss": 0,
+      "relaunch": 0,
+      "launch": 0,
+      "dones": 0
+    },
+    "moves_to_next_life_loss": 32,
+    "native_ball": [
+      107,
+      92
+    ],
+    "ram_xy": [
+      99,
+      32
+    ],
+    "cause": "Brick seam anchor",
+    "evidence": "Blue row 31 touches the red body on rows 32\u201333",
+    "corrected_first_failure": null
+  },
+  {
+    "start": 133619,
+    "original_failure_move": 13,
+    "inspected_move": 13,
+    "episode": 170,
+    "episode_seed": 7383,
+    "episode_seed_frame": 111,
+    "episode_frame": 124,
+    "ale_frame": 496,
+    "flags": {
+      "life_loss": 0,
+      "relaunch": 0,
+      "launch": 0,
+      "dones": 0
+    },
+    "moves_to_next_life_loss": 227,
+    "native_ball": [
+      124,
+      188
+    ],
+    "ram_xy": [
+      116,
+      80
+    ],
+    "cause": "Joined to paddle edge",
+    "evidence": "A discarded tip on line 188 leaves one 18-column red run",
+    "corrected_first_failure": 13
+  },
+  {
+    "start": 162375,
+    "original_failure_move": 11,
+    "inspected_move": 11,
+    "episode": 203,
+    "episode_seed": 7416,
+    "episode_seed_frame": 32,
+    "episode_frame": 43,
+    "ale_frame": 172,
+    "flags": {
+      "life_loss": 0,
+      "relaunch": 0,
+      "launch": 0,
+      "dones": 0
+    },
+    "moves_to_next_life_loss": 222,
+    "native_ball": [
+      9,
+      189
+    ],
+    "ram_xy": [
+      1,
+      80
+    ],
+    "cause": "Fully inside paddle",
+    "evidence": "Uniform red paddle x=0..15",
+    "corrected_first_failure": 11
+  },
+  {
+    "start": 162376,
+    "original_failure_move": 10,
+    "inspected_move": 10,
+    "episode": 203,
+    "episode_seed": 7416,
+    "episode_seed_frame": 33,
+    "episode_frame": 43,
+    "ale_frame": 172,
+    "flags": {
+      "life_loss": 0,
+      "relaunch": 0,
+      "launch": 0,
+      "dones": 0
+    },
+    "moves_to_next_life_loss": 222,
+    "native_ball": [
+      9,
+      189
+    ],
+    "ram_xy": [
+      1,
+      80
+    ],
+    "cause": "Fully inside paddle",
+    "evidence": "Uniform red paddle x=0..15",
+    "corrected_first_failure": 10
+  },
+  {
+    "start": 162386,
+    "original_failure_move": 1,
+    "inspected_move": 0,
+    "episode": 203,
+    "episode_seed": 7416,
+    "episode_seed_frame": 43,
+    "episode_frame": 43,
+    "ale_frame": 172,
+    "flags": {
+      "life_loss": 0,
+      "relaunch": 0,
+      "launch": 0,
+      "dones": 0
+    },
+    "moves_to_next_life_loss": 222,
+    "native_ball": [
+      9,
+      189
+    ],
+    "ram_xy": [
+      1,
+      80
+    ],
+    "cause": "Fully inside paddle",
+    "evidence": "Uniform red paddle x=0..15",
+    "corrected_first_failure": 1
+  },
+  {
+    "start": 276075,
+    "original_failure_move": 32,
+    "inspected_move": 32,
+    "episode": 337,
+    "episode_seed": 7550,
+    "episode_seed_frame": 310,
+    "episode_frame": 342,
+    "ale_frame": 1368,
+    "flags": {
+      "life_loss": 0,
+      "relaunch": 0,
+      "launch": 0,
+      "dones": 0
+    },
+    "moves_to_next_life_loss": 4,
+    "native_ball": [
+      43,
+      196
+    ],
+    "ram_xy": [
+      35,
+      84
+    ],
+    "cause": "Pre-loss blank",
+    "evidence": "The native ball box is black four decisions before the life loss",
+    "corrected_first_failure": 32
+  }
+]

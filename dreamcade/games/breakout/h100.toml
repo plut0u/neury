@@ -1,0 +1,16 @@
+data = "data/breakout"
+out = "runs/breakout-main"
+widths = [32, 64, 96]
+batch = 256
+lr = 0.0002
+steps = 1000000
+save_every = 1000
+save_seconds = 300
+eval_every = 1000
+log_every = 25
+seed = 31415
+compile = true
+ema = 0.999
+context_noise = 0.20
+
+action_conditioning = "history"

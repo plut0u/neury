@@ -1,0 +1,60 @@
+{
+  "used_for_decoder_diagnosis": {
+    "screened": 96,
+    "selected": true,
+    "seed": 140091,
+    "score": 286,
+    "min_remaining": 35,
+    "counts": {
+      "total": 1651,
+      "visible": 1628,
+      "near": 1600,
+      "upper": 108,
+      "upper_near": 106,
+      "brick": 1651,
+      "paddle": 1650
+    }
+  },
+  "independent_screen": {
+    "screened": 192,
+    "selected": false
+  },
+  "upper_audit": {
+    "screened": 192,
+    "selection": "all games that hit a top-row brick; secondary post-screen analysis; decoder frozen",
+    "games": [
+      {
+        "seed": 265044,
+        "frames": 1096,
+        "exact_brick_boards": 1096
+      },
+      {
+        "seed": 265070,
+        "frames": 689,
+        "exact_brick_boards": 689
+      },
+      {
+        "seed": 265077,
+        "frames": 739,
+        "exact_brick_boards": 739
+      },
+      {
+        "seed": 265131,
+        "frames": 1423,
+        "exact_brick_boards": 1423
+      },
+      {
+        "seed": 265158,
+        "frames": 1451,
+        "exact_brick_boards": 1451
+      },
+      {
+        "seed": 265166,
+        "frames": 1290,
+        "exact_brick_boards": 1290
+      }
+    ],
+    "above": 0,
+    "near": 0
+  }
+}

@@ -65,7 +65,7 @@ class Trainer:
         self.r = replay
         d = self.device = replay.device
         torch.manual_seed(cfg["seed"])
-        self.model = UNet(cfg["widths"]).to(d)
+        self.model = UNet.from_config(cfg).to(d)
         self.ema = copy.deepcopy(self.model).requires_grad_(False).eval()
         self.opt = torch.optim.AdamW(self.model.parameters(), lr=cfg["lr"])
         self.rng = generator(d, cfg["seed"] + 1)
@@ -74,6 +74,11 @@ class Trainer:
             pk = load(resume)
             if pk["format"] != 1 or pk["dataset"] != replay.identity:
                 raise ValueError("dataset or format mismatch on resume")
+            if (
+                pk["config"].get("action_conditioning", "history")
+                != self.model.action_conditioning
+            ):
+                raise ValueError("incompatible resume setting action_conditioning")
             for key in ["widths", "batch", "lr", "ema", "context_noise", "seed"]:
                 if pk["config"][key] != cfg[key]:
                     raise ValueError(f"incompatible resume setting {key}")
