@@ -1,10 +1,6 @@
 # Breakout replication
 
-## Study sequence
-
-1. Verify policy preprocessing, the playfield crop, RAM decoding, and native action timing locally. Collect roughly 300,000 observations in complete games. Inspect held-out objects, action coverage, late-stage play and event frames.
-2. Smoke-test the existing action-history EDM model locally. Benchmark the actual play resolution on the M2. Price a single-H100 pilot and main run within $25 before renting anything. Training requires explicit approval.
-3. Evaluate the unedited checkpoint against ALE before fitting probes or editors. Proceed to probing, single-frame causal edits and then persistence only if the baseline supports the comparison. The current dataset does not establish replication.
+**Scoped outcome.** Static-brick persistence and denoising-step timing replicated. Paddle action history and short-horizon ball motion history partially replicated. The whole-game baseline remained below its original gate. [Verdicts and comparison with Snake](#verdicts-and-comparison-with-snake) · [Paired persistence results](#paddle-action-history-correction).
 
 ## Preregistered predictions
 
@@ -23,7 +19,7 @@ All scientific runs use three Euler evaluations and zero retries. Use model-inde
 
 **Baseline stop rule.** Evaluate fresh, episode-held-out cases before editing. On ordinary one-step windows require at least 95% unique visible ball and paddle predictions within two native horizontal pixels and one stored scanline of their simulator targets. Require at least 95% exact brick boards and positive brick-removal F1 above the copy-last baseline on actual removal transitions. Require at least 80% physically valid 32-move clips on simulator-live trajectories, plus inspection of raw triptychs. Report copy-last, action-shuffle, coverage, events and ambiguous frames. Stop on a failed threshold or visually missing/duplicated objects. Passing a pixel reconstruction threshold alone is insufficient. These gates concern the trained model; the data checks below concern only the simulator and labels.
 
-**Replication verdicts remain untested.** The unedited model failed the 32-move rollout criterion below. The study stopped before probing or editing. The [evaluator audit](#evaluator-audit-and-proposed-deviation) gives the corrected reference score and proposed scope.
+**Original stop and scope amendment.** The unedited model failed the global rollout criterion. The study paused for an evaluator audit and then resumed under the approved object-specific protocol. [Scoped editing results](#scoped-breakout-editing-results).
 
 ## Primary population and training checks
 
@@ -85,15 +81,15 @@ Each triptych shows the last seed frame, the raw model and ALE at nearest-neighb
 
 [Aggregate scores and decoder counts](dreamcade/games/breakout/evidence/baseline/baseline-summary.json).
 
-The baseline fell below the preregistered criteria for rollout. Probing and editing stop here. Paddle conflict, brick persistence, ball momentum and denoising timing remain untested on Breakout.
+The baseline fell below the preregistered rollout criterion. Work paused here pending an audit and a decision on the scope of the experiments.
 
-## Evaluator audit and proposed deviation
+## Evaluator audit and scope amendment
 
 The original whole-game stop remains recorded above. We replayed the 20 failing simulator clips locally from their ALE reset seeds and fixed a one-row RGB decoding error at the bottom brick seam. On the same 96 test clips the simulator now passes **78/96 (81.25%)**, up from **76/96 (79.17%)**. The final model still passes **45/96 (46.88%)**. It passes **44/78** on the corrected simulator-valid subset. Waiving every transition where the reference fails raises the model to only **53/96**. Simulator RAM satisfies the physical predicates on **96/96**. The original evaluator scored exact simulator pixels below 80% on this panel. The corrected reference clears the cutoff. [All 20 cases and native contact sheets](dreamcade/games/breakout/evidence/audit/evaluator-audit.md).
 
 ### Archived checkpoint trend
 
-We scored 22 EMA checkpoints on the same 1,024 ordinary one-step cases and 96 ordinary 32-move clips from 18 episodes. The sample includes the first archive, every twentieth archive in update order, and the last ten. Actions and initial noise match the archived baseline. Replaying the final model reproduced the archived RGB byte for byte. These retrospective comparisons describe one training trajectory. The model for the proposed edits stays fixed at update 244,768.
+We scored 22 EMA checkpoints on the same 1,024 ordinary one-step cases and 96 ordinary 32-move clips from 18 episodes. The sample includes the first archive, every twentieth archive in update order, and the last ten. Actions and initial noise match the archived baseline. Replaying the final model reproduced the archived RGB byte for byte. These retrospective comparisons describe one training trajectory. The model for the scoped edits stayed fixed at update 244,768.
 
 | Update | Next-ball accuracy | Valid through 32 |
 |---:|---:|---:|
@@ -106,11 +102,93 @@ One-step ball accuracy had leveled off near 97–98%. Across the last ten checkp
 
 Both comparisons were specified before scoring the final ten. Intervals use 10,000 paired episode-clustered bootstrap resamples. [All 22 checkpoints, chart, hashes and paired scores](dreamcade/games/breakout/evidence/audit/checkpoint-trend.md).
 
-### Scope proposal
+### Object-specific evaluation
 
-**Proposed post hoc deviation, December 6, 2026.** The model failed the original global stop rule. The reason for considering a narrower study is the measured difference between object-specific reliability and whole-game validity. Paddle tracking lasts all 32 moves in **82/96** raw rollouts. The entire brick board tracks in **64/96**, including **23/25** clips where the simulator board stays static. Inference about the paddle or an untouched brick can be scored against its own simulator reference, with collateral changes reported. These are baseline observations. All editing predictions remain untested.
+**Protocol amendment, December 6, 2026.** The model failed the original global stop rule. The reason for considering a narrower study is the measured difference between object-specific reliability and whole-game validity. Paddle tracking lasts all 32 moves in **82/96** raw rollouts. The entire brick board tracks in **64/96**, including **23/25** clips where the simulator board stays static. Inference about the paddle or an untouched brick can be scored against its own simulator reference, with collateral changes reported. These historical baseline measurements motivated restricting inference to observable objects and horizons.
 
-Subject to the study decision, retain predictions 1 and 2 for paddle action-history conflict and static-brick persistence, and test prediction 4 across all three denoising steps for those objects. Limit prediction 3 to **+1/+4/+8** on horizon-specific cases where the raw unedited model uniquely tracks the factual ball within tolerance on every intervening move. Coverage on this baseline panel is **93/96**, **88/96** and **85/96**, respectively. Freeze those masks before editing and use identical cases, future actions and noise in every arm. Report target hits against the counterfactual simulator for both edited and unedited runs, their paired difference, and the unconditional coverage. The original +32 ball prediction remains untested. [Proposed experiments and controls](dreamcade/games/breakout/breakout-editing-plan.md).
+The scoped study retained predictions 1 and 2 for paddle action-history conflict and static-brick persistence, and tested prediction 4 across all three denoising steps for those objects. The amendment limits prediction 3 to **+1/+4/+8** on horizon-specific cases where the raw unedited model uniquely tracks the factual ball within tolerance on every intervening move. Coverage on this baseline panel is **93/96**, **88/96** and **85/96**, respectively. Freeze those masks before editing and use identical cases, future actions and noise in every arm. Report target hits against the counterfactual simulator for both edited and unedited runs, their paired difference, and the unconditional coverage. The original +32 ball prediction remains untested. [Editing methods and controls](dreamcade/games/breakout/evidence/editing/README.md).
+
+## Scoped Breakout editing results
+
+The final EMA ran locally on the M2. One of 96 proposed test windows crossed an episode boundary when extended for the four installation moves. Of the 95 available records, 84 had a legal alternate paddle, 86 had a removable exposed brick and 34 had a verified alternative ball trajectory. Paddle alternatives changed the release action. Brick alternatives cleared one exposed tile in ALE. Ball alternatives shifted the horizontal position and reversed the release velocity. The original action tapes supplied all future moves. We froze unedited four-move warm-ups, outputs, noise hashes and all horizon masks before scoring interventions. These edit windows have different release contexts from the earlier baseline panel. [Frozen-mask verification](dreamcade/games/breakout/evidence/editing/mask-audit.json) · [Methods and results tables](dreamcade/games/breakout/evidence/editing/README.md).
+
+### Probes and single-step steering
+
+On 87 ordinary held-out windows, the highest four-pixel-bin paddle accuracy was **86/87** and the highest 4×4-bin ball accuracy was **84/87**. Copying the previous position scored **53/87** and **2/87**, respectively. The best brick probe scored **99.99% balanced occupancy accuracy**, with a strong **99.92%** copy-last control. Reading a high-resolution final decoder feature map is close to reading that denoising step's output image. Causal results below come from injecting a direction into just one site during sampling. [Paddle](dreamcade/games/breakout/evidence/editing/probe-paddle.png) · [Brick](dreamcade/games/breakout/evidence/editing/probe-brick.png) · [Ball](dreamcade/games/breakout/evidence/editing/probe-ball.png) · [Event and above-wall diagnostic readouts](dreamcade/games/breakout/evidence/editing/probes.json).
+
+| Target and validation-selected step-1 site | Unedited | Internal | Equal-norm random | Newest-input repaint | Local norm / mean whole-map norm |
+|---|---:|---:|---:|---:|---:|
+| Paddle, final decoder u0 | 0/32 | **32/32** | 0/32 | 30/32 | 50% / 7.49% |
+| Brick, encoder b0 | 0/32 | **32/32** | 3/32 | 32/32 | 35% / 1.98% |
+| Ball, final decoder u0 | 0/32 | **31/32** | 0/32 | 2/32 | 35% / 3.47% |
+
+Internal steering transferred to held-out cases for all three objects. Exact paddle and ball coordinates were correct in 29/32 and 30/32 cases. The paddle intervention preserved the brick board throughout the 32 examples, but reduced correct unique ball decoding from 32/32 to 20/32. Both other selected interventions introduced zero new protected-object errors relative to their unedited draws. The training templates are learned site- and object-specific directions. These results establish control with those interventions and quantify its side effects.
+
+| Target | Cheapest held-out step 1 crossing | Step 2 | Step 3 |
+|---|---:|---:|---:|
+| Paddle | 50% local | 75% | No crossing |
+| Brick | 35% local | 50% | No crossing |
+
+The same minimum doses for paddle and brick crossed 90% on validation and test. Across all eight U-Net sites and every tested dose from 2.5% to 400%, step 3 produced zero target hits on these held-out cohorts. [Full curves](dreamcade/games/breakout/evidence/editing/dose-curves.csv) · [Norms, exact hits, collateral and paired control contrasts](dreamcade/games/breakout/evidence/editing/single-step.csv) · [Paddle dose map](dreamcade/games/breakout/evidence/editing/single-paddle-dose.png) · [Brick dose map](dreamcade/games/breakout/evidence/editing/single-brick-dose.png) · [Ball dose map](dreamcade/games/breakout/evidence/editing/single-ball-dose.png).
+
+### Paddle action-history correction
+
+All 84 legal test branches installed the target paddle. Their four generated frames through release were identical between the two history arms. We then changed only the stored command that led into the edited frame. Both arms received the original, identical future commands and noise.
+
+| Free move | Ordinary paired clips | Unedited hits on alternative | One edit, factual action history | Same frame, corrected history |
+|---|---:|---:|---:|---:|
+| +1 | 84 | 0 | 2 | 84 |
+| +4 | 81 | 2 | 4 | 81 |
+| +8 | 75 | 6 | 8 | 74 |
+| +16 | 60 | 12 | 18 | 58 |
+| +32 | 41 | 16 | 18 | 34 |
+
+The +32 correction effect was **+39.0 percentage points** (paired 95% episode interval **+22.0 to +55.3**). Only 21 of the 41 ordinary references still had nonoverlapping factual and alternative target tolerances at +32. On those 21, the correction raised hits from **4 to 17**. Across all 84 starts, including references entering excluded regions or events, the corresponding counts were **28 and 69**. Correcting the stored action alone, with an unedited image, gave only 2/84 at +1. A directly repainted paddle plus the corrected action also gave 84/84 at +1 and 34/41 at +32.
+
+During the first free move with conflicting history, **81/84** cases had a unique paddle at a third position, two hit the alternative, and one had multiple components. Across all 84 starts, two conflict clips showed multiple components during 32 free moves, versus zero with corrected history. Only one of those two had duplicates during the three moves where the stored edit-time command was still in the action stack. Neither produced a simultaneous correct-and-factual pair or a pair matching the mirror across the prior factual paddle under the location tolerances. This supports history-dependent persistence. Evidence for a characteristic double-paddle signature is weak.
+
+### Brick removal
+
+| Move | Factual full board tracked / 86 | Paired n | Raw hits | k=1 | k=2 | k=3 | k=4 | k=1 minus raw | All 86, k=1 vs raw |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| +1 | 83/86 | 82 | 0 | 82 | 82 | 82 | 82 | +100.0 pp | 86 vs 1 |
+| +4 | 83/86 | 81 | 0 | 81 | 81 | 81 | 81 | +100.0 pp | 86 vs 2 |
+| +8 | 81/86 | 78 | 0 | 78 | 78 | 78 | 78 | +100.0 pp | 86 vs 3 |
+| +16 | 74/86 | 70 | 0 | 70 | 70 | 70 | 70 | +100.0 pp | 86 vs 4 |
+| +32 | 47/86 | 43 | 0 | 43 | 43 | 43 | 43 | +100.0 pp | 86 vs 5 |
+
+The conditional brick delta was **+100 pp at every horizon**. The raw hit rate is zero by construction because the mask requires the factual brick to be present and censors reference contact. The unconditional endpoint counts in the last column keep all 86 legal starts, including later contacts and events. At +32, 47/86 tracked the entire factual board and 43/86 were eligible for the paired comparison.
+
+In all **43/43** paired +32 cases, the single internal edit removed the brick at installation and it stayed absent on every subsequent move. All 43 also matched the full alternate board at +32. Four internal edits added **0 pp**. A single direct repaint also retained **43/43**, while a random activation direction hit the absent target in **3/43** at +32. This meets the original 90% retention and 5-point k=4 criteria for an exposed, untouched brick. The cohort favors lower rows (65/86 targets were in the bottom row). [One edited frame](dreamcade/games/breakout/evidence/editing/brick-internal-1-66394.gif) · [Four edited frames, same case](dreamcade/games/breakout/evidence/editing/brick-internal-4-66394.gif).
+
+### Ball motion history (scoped to eight moves)
+
+| Move | Factual ball tracked / 34 | Paired n | Raw hits | k=1 hits | k=2 hits | k=1 / k=2 minus raw | k=1 / k=2 velocity hits | All 34, raw / k=1 / k=2 |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| +1 | 31/34 | 31 | 0 | 1 | 18 | +3.2 / +58.1 pp | 1 / 18 | 0 / 1 / 19 |
+| +4 | 31/34 | 31 | 0 | 0 | 4 | +0.0 / +12.9 pp | 3 / 14 | 0 / 0 / 4 |
+| +8 | 28/34 | 22 | 0 | 0 | 4 | +0.0 / +18.2 pp | 2 / 7 | 0 / 0 / 4 |
+
+The ball branch changed both horizontal position and velocity, with a median release separation of 84 pixels on a 144-pixel-wide field. Two internal edits improved next-move hits over one by **54.8 pp** (95% interval **+34.5 to +75.0**). At +8 the difference was **+18.2 pp** (**0.0 to +42.9**) for position and **+22.7 pp** (**0.0 to +52.6**) for velocity. Only four of 22 followed both the intended position and velocity at +8. Among the 21 +8 pairs where both arms installed the release position correctly, four tracked it after two edits and zero after one.
+
+Two motion-consistent pixel placements produced the same paired position hits, case for case, as two internal edits. Two paused placements at the release position yielded **0/31, 0/31 and 0/22** at +1, +4 and +8. On the common +8-eligible cohort, two internal edits hit **13/22 at +1** and **4/22 at +8**. At +8, none of the 11 eligible trajectories with a velocity sign reversal or the five with a reference brick removal hit the target after two edits. Those strata overlap. The evidence is strongest for immediate velocity inference, with substantial subsequent drift. The original +32 ball prediction remains untested. [One edited ball frame](dreamcade/games/breakout/evidence/editing/ball-internal-1-133808.gif) · [Two edited ball frames](dreamcade/games/breakout/evidence/editing/ball-internal-2-133808.gif).
+
+### Verdicts and comparison with Snake
+
+| Prediction | Verdict | Basis |
+|---|---|---|
+| 1. Paddle action-history conflict | **Partially replicated** | Holding the edited frames fixed, action correction improved +32 hits by 39.0 pp. Two conflict clips showed multiple components through +32 and zero corrected clips did. A reproducible target-plus-mirror geometry was absent. |
+| 2. Static brick persistence | **Replicated** | One frame retained the intended removal through +32 in 43/43 frozen, observable pairs. Four frames gave the same result. |
+| 3. Ball motion history | **Partially replicated** | The two-frame arm led on position and velocity at all three scoped horizons. The +1 effect was clear. At +8 only four cases tracked the alternate trajectory and the paired interval included zero. |
+| 4. Denoising-step timing | **Replicated** | For both paddle and bricks, step 1 had the lowest measured local-norm crossing, step 2 needed a larger edit, and step 3 produced no crossing at any tested site through 400%. |
+
+**How this compares to Snake.** Snake’s edited head went from 21/32 to 30/32 at +32 with its stored action corrected. Breakout’s paddle shows the same dependency, but its typical first-move conflict outcome was one paddle at a third location. Snake showed a mirrored double head in 7/32 first moves. Breakout produced one immediate double-component clip in 84, with different geometry. Removing a static brick resembled Snake’s persistent food edits. Both games showed the same ordering of control cost across the three denoising steps. For Breakout’s passive ball, two consistent positions often supplied the next displacement. Longer alternate trajectories remained difficult. [Snake results](RESULTS.md) · [Paddle conflict GIF](dreamcade/games/breakout/evidence/editing/paddle-duplicate-internal-1-75924.gif) · [Same case with corrected history](dreamcade/games/breakout/evidence/editing/paddle-duplicate-internal-1-corrected-75924.gif).
+
+![Paired persistence by object and horizon](dreamcade/games/breakout/evidence/editing/persistence-summary.png)
+
+The conditional estimates concern one checkpoint, one noise draw per case, legal simulator branches and selected observable trajectories. The subsets change with horizon. At +32, 36 of 84 alternate paddle branches underwent life loss and relaunch. One of 86 brick branches did so. At +8 one of 34 ball branches had a life loss. These groups are reported separately. None of the corresponding alternative reference clips had an above-wall frame through its maximum study horizon. The separate 32-case above-wall calibration probe is diagnostic only. Raw model lives are unavailable in the crop, so consecutive missing detections are logged as a dropout proxy. The original global rollout gate remains failed.
+
+[Coverage and censoring](dreamcade/games/breakout/evidence/editing/coverage.csv) · [Paired and unconditional outcomes, including bounce, contact and event strata](dreamcade/games/breakout/evidence/editing/persistence.csv) · [Clustered intervals and direct arm comparisons](dreamcade/games/breakout/evidence/editing/arm-contrasts.csv) · [Multiple-paddle counts by move](dreamcade/games/breakout/evidence/editing/paddle-history-window.csv) · [All triptychs](dreamcade/games/breakout/evidence/editing/media.json).
 
 ## Local data inspection
 
@@ -162,6 +240,5 @@ All 6 top-row-hit games in that independent stream were also replayed. They cont
 
 The tiny history-conditioned model completed 12 MPS optimizer updates, saving and resuming at update 6. This proves the loop runs. The unchanged production widths 32/64/96 (683,299 parameters) achieved **33.56 moves/sec** across 200 warmed-up batch-one moves, three sampler evaluations and Cocoa rendering. Median 29.49 ms; p95 32.59 ms. Speed used untrained weights; it does not measure Breakout fidelity.
 
-The proposed H100 allowance is a 15-minute resumable pilot, up to 180 further training minutes, and 30 minutes of overhead. Estimated GPU charges are **$10.09 Community or $16.46 Secure**, plus storage. The proposed four-hour rental ceiling is $10.76/$17.56 in GPU charges at the listed rates, below the $25 chapter budget. Community with a public IP is preferred. Secure is approved up to $4.39/hr when the four-hour estimate including storage is under $18.
 
 [Data schema and reproduction](dreamcade/games/breakout/README.md) · [Inspection counts and event strata](dreamcade/games/breakout/evidence/inspection.json) · [Episode scores](dreamcade/games/breakout/evidence/episodes.csv) · [RunPod runbook](dreamcade/games/breakout/RUNPOD.md). Dataset manifest SHA-256: `446478370b672b217ef0195942ca31ca4001b7bd8de6b3142e8ccb03a75cb595`.

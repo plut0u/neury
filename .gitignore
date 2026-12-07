@@ -10,3 +10,12 @@ runs/
 .DS_Store
 
 .ruff_cache/
+
+/error.log
+/dreamcade/games/breakout/evidence/editing/*.jsonl.gz
+/dreamcade/games/breakout/evidence/editing/single-*-cases.npz
+/dreamcade/games/breakout/evidence/editing/frozen-masks.json
+/dreamcade/games/breakout/evidence/editing/reference-observability.json
+/dreamcade/games/breakout/evidence/editing/paddle-multiple-components.json
+/dreamcade/games/breakout/evidence/editing/example-cases.json
+/dreamcade/games/breakout/evidence/editing/design.json

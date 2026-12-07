@@ -109,6 +109,6 @@ Dose thresholds are empirical crossings on the same finite test grid. No-crossin
 
 ## Rental closeout
 
-At the user-reported $4.40/hour including storage, 80.52 minutes from deployment to full local verification corresponds to about $5.90. This is an estimate, not an invoice. The GPU stop was requested after verification and the user confirmed termination. The remainder of the analysis ran on the Mac.
+At the recorded $4.40/hour including storage, 80.52 minutes from deployment to full local verification corresponds to about $5.90. This is an estimate, not an invoice. The remainder of the analysis ran on the Mac.
 
 Operational note: extraction on the mounted pod volume required `tar --no-same-owner -xzf ../current-action-v1.tgz`. The archive checksum, locked configuration and data were verified; file ownership was the only extraction adjustment.

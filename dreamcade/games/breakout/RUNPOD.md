@@ -1,20 +1,8 @@
 # Breakout training on one H100 SXM
 
-**Approved for one on-demand H100 SXM with a public IP.** No pod is needed for collection, label inspection, the local smoke test or evaluation. The earlier Snake rental is unrelated.
+The training run used PyTorch 2.8.0+cu128, an H100 SXM 80 GB, a 50 GB container disk and a 30 GB volume mounted at `/workspace`.
 
-| Allowance | GPU time | Community at $2.69/hr | Secure at $4.39/hr |
-|---|---:|---:|---:|
-| Pilot, starting from scratch | 15 min | $0.67 | $1.10 |
-| Main, resuming the pilot | Up to 180 min | $8.07 | $13.17 |
-| Setup, transfer, validation and shutdown | 30 min | $1.35 | $2.20 |
-| Planned total | 3 hr 45 min | $10.09 | $16.46 |
-| Hard rental ceiling | 4 hr | $10.76 | $17.56 |
-
-Storage is extra. At $0.10/GB/month, 30 GB container plus 30 GB volume for four hours is about $0.03–0.04. Confirm the [GPU offer](https://www.runpod.io/gpu-models/h100-sxm) and [disk rate](https://docs.runpod.io/pods/storage/types) at deployment. This proposal leaves at least $7 of the $25 credit available at the quoted Secure rate. A time-limited Python job does not stop GPU billing.
-
-The December 6 rental used the console-recommended 50 GB container and a 30 GB volume at `/workspace`. RunPod displayed $4.40/hour including storage. The image selected in checkout was `runpod/pytorch:2.2.0-cu1281-torch280-ubuntu2404`. SSH confirmed PyTorch 2.8.0+cu128 and one NVIDIA H100 80GB HBM3.
-
-## On the Mac, before any rental
+## Build the training archive
 
 ```bash
 .venv/bin/python scripts/verify_template.py
@@ -24,7 +12,7 @@ The December 6 rental used the console-recommended 50 GB container and a 30 GB v
 
 ## Deployment
 
-Prefer one on-demand Community H100 SXM 80 GB with a public IP. If Community has no matching offer, use Secure up to $4.39/hr when four hours including storage costs under $18. Use the official `runpod-torch-v280` PyTorch 2.8.0 template, one GPU, 30 GB container and 30 GB persistent volume at `/workspace`. Register the Mac's SSH public key and enable SSH on TCP 22. Start the four-hour clock at deployment. Record the time and timezone. Reserve the final 15 minutes for download, verification and stopping GPU billing; keep a manual alarm as a fallback. If the console shows an all-in rate of $4.50/hr or higher, pause before deployment.
+Use the `runpod-torch-v280` template with one H100 SXM, a public IP, and an SSH port mapped to TCP 22. The recorded run used `runpod/pytorch:2.2.0-cu1281-torch280-ubuntu2404`.
 
 On the Mac:
 
@@ -49,9 +37,7 @@ uv pip install --python .venv/bin/python 'numpy>=1.26,<3' 'Pillow>=10,<13'
 .venv/bin/python -m dreamcade.games.breakout.train train --max-minutes 15 --respawn-retries 0 --denoising-steps 3
 ```
 
-The preflight checks the hardware and on-device replay against the original NPZ windows. The pilot trains the actual model with BF16, compilation, batch 256, AdamW at 0.0002 and EMA at 0.999. The H100 preloads the unpacked frames as uint8 (about 10.8 GiB) and indexes episode-safe minibatches on device. This is a larger crop than Snake; Breakout throughput is unmeasured. Inspect the pilot's measured training targets/sec, finite losses, sampled motion and checkpoint before spending the main allowance. If the ball vanishes from predictions or the data loader/preflight fails, diagnose locally. Do not spend the allowance blindly.
-
-If proceeding within the approved budget:
+The preflight compares GPU-resident replay windows against the NPZ shards. Training uses BF16, batch 256, AdamW at 0.0002, compilation, and EMA decay 0.999. Resume from the pilot checkpoint with the same dataset and configuration.
 
 ```bash
 .venv/bin/python -m dreamcade.games.breakout.train train --max-minutes 180 \
@@ -77,7 +63,7 @@ ssh -p "$PORT" "root@$HOST" "cd '$REMOTE' && sha256sum latest.pt" > "$LOCAL/late
 .venv/bin/python -c 'from neury.train import load; p=load("runs/downloads/breakout-main/latest.pt"); assert p["config"]["game"]=="breakout"; print(p["step"],p["dataset"])'
 ```
 
-Terminate the pod and confirm billing stopped. If backup is incomplete near the ceiling, stop to preserve the volume and ask before any extension. Run the simulator-vs-model baseline on the Mac before fitting any probe or editor. The smoke checkpoint and the data-decoder test do not satisfy that baseline.
+After verifying the local backup, terminate the pod to release the GPU and volume.
 
 ## Local checkpoint monitoring
 
@@ -88,4 +74,4 @@ caffeinate -i .venv/bin/python -u -m dreamcade.games.breakout.monitor \
   --training-start "$PILOT_START_UTC" --respawn-retries 0 --denoising-steps 3
 ```
 
-The monitor takes hash-verified snapshot copies from the mirror around pilot minutes 15, 60 and 90, with elapsed time measured continuously across pilot and main training. Read each `runs/breakout-monitor/checks/minute-*/quick.json` and its `trend.json` when available. Report the actual snapshot time and update number. Review plateau recommendations while the pod is running. The deployment clock governs the four-hour ceiling.
+The monitor evaluates verified checkpoints at 15, 60 and 90 minutes from pilot start. Scores, snapshot times and paired changes are written under `runs/breakout-monitor/checks/`.

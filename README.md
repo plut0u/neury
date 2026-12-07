@@ -45,3 +45,7 @@ python -m neury smoke --resume runs/smoke/latest.pt --steps 5000
 ```
 
 For GPU training, see the [single-H100 setup and benchmark commands](docs/RUNPOD.md).
+
+## Breakout
+
+[Data collection and training](dreamcade/games/breakout/README.md) · [Editing experiments and results](RESULTS_BREAKOUT.md#scoped-breakout-editing-results)

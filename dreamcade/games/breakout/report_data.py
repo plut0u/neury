@@ -208,7 +208,6 @@ def run():
         "",
         f"The tiny history-conditioned model completed 12 MPS optimizer updates, saving and resuming at update 6. This proves the loop runs. The unchanged production widths 32/64/96 ({bench['parameters']:,} parameters) achieved **{bench['fps']:.2f} moves/sec** across {bench['moves']} warmed-up batch-one moves, three sampler evaluations and Cocoa rendering. Median {bench['median_ms']:.2f} ms; p95 {bench['p95_ms']:.2f} ms. Speed used untrained weights; it does not measure Breakout fidelity.",
         "",
-        "The proposed H100 allowance is a 15-minute resumable pilot, up to 180 further training minutes, and 30 minutes of overhead. Estimated GPU charges are **$10.09 Community or $16.46 Secure**, plus storage. The proposed four-hour rental ceiling is $10.76/$17.56 in GPU charges at the listed rates, below the $25 chapter budget. Community with a public IP is preferred. Secure is approved up to $4.39/hr when the four-hour estimate including storage is under $18.",
         "",
         f"[Data schema and reproduction](dreamcade/games/breakout/README.md) · [Inspection counts and event strata]({imgs}/inspection.json) · [Episode scores]({imgs}/episodes.csv) · [RunPod runbook](dreamcade/games/breakout/RUNPOD.md). Dataset manifest SHA-256: `{r['data_sha256']}`.",
         "",

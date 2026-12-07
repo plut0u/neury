@@ -1,0 +1,10 @@
+{
+  "checkpoint": "c0f07ce0f9adb831005c4d2d0fb1a9c486ed8634ae767b2c89d25d3b559538e5",
+  "mask_sha256": "d210188b62ca811b0226bf3d5934b43d01a0cbb81ca202e67168348bac46889f",
+  "verified_horizon_cases": {
+    "paddle": 420,
+    "ball": 102,
+    "brick": 430
+  },
+  "raw_rollouts": 95
+}

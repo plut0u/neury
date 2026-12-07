@@ -1,6 +1,6 @@
 # Breakout adapter
 
-Run from the neury repository root with its Python environment. Breakout lives in the requested `dreamcade/games/breakout/` directory; the world model, replay-window interface, optimizer, sampler and checkpoint/resume code come from `neury`. The game-specific requirements are for collection/inspection on the Mac. The training pod only needs the existing PyTorch stack.
+Run the commands from the repository root. The Breakout adapter uses the shared `neury` world model, optimizer, sampler and checkpoint format. Install the game-specific dependencies for collection and evaluation.
 
 ```bash
 uv pip install --python .venv/bin/python -r dreamcade/games/breakout/requirements.txt
@@ -34,4 +34,8 @@ The episode-disjoint split uses the original seeded 90/5/5 convention. In the in
 .venv/bin/python -m dreamcade.games.breakout.train bench --device mps --moves 200 --respawn-retries 0 --denoising-steps 3
 ```
 
-Smoke preloads two training episodes and one each from validation and test. It saves and reloads the shared trainer checkpoint halfway through. For a new smoke run use a fresh `--out`. The untrained production-width benchmark includes MPS synchronization, frame download, scaling and native pygame display. Smoke output is a plumbing check only. [Training runbook and cost ceiling](RUNPOD.md) · [Preregistered predictions and inspection results](../../../RESULTS_BREAKOUT.md).
+Smoke preloads two training episodes and one each from validation and test. It saves and reloads the shared trainer checkpoint halfway through. For a new smoke run use a fresh `--out`. The untrained production-width benchmark includes MPS synchronization, frame download, scaling and native pygame display. [H100 training commands](RUNPOD.md) · [Preregistered predictions and inspection results](../../../RESULTS_BREAKOUT.md).
+
+## Activation editing
+
+[Experiment commands and inputs](evidence/editing/README.md) · [Results and comparison with Snake](../../../RESULTS_BREAKOUT.md#verdicts-and-comparison-with-snake)
