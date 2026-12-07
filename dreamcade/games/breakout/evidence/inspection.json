@@ -1,0 +1,300 @@
+{
+  "data_sha256": "446478370b672b217ef0195942ca31ca4001b7bd8de6b3142e8ccb03a75cb595",
+  "frames": 304965,
+  "transitions": 304598,
+  "episodes": 367,
+  "shards": 67,
+  "shard_bytes": 42024163,
+  "shape": [
+    88,
+    144,
+    3
+  ],
+  "actions": {
+    "NOOP": 32111,
+    "FIRE": 171296,
+    "RIGHT": 50439,
+    "LEFT": 50752
+  },
+  "random_actions": {
+    "NOOP": 18891,
+    "FIRE": 19135,
+    "RIGHT": 18944,
+    "LEFT": 18810
+  },
+  "counts": {
+    "random_branch": 75780,
+    "life_loss": 1835,
+    "launch": 1835,
+    "relaunch": 1468,
+    "serve_helper": 1610,
+    "terminated": 367,
+    "truncated": 0,
+    "clean_windows": 295140,
+    "event_windows": 8357
+  },
+  "ticks": {
+    "4": 304292,
+    "1": 144,
+    "2": 60,
+    "3": 102
+  },
+  "native_frames": 1217738,
+  "splits": {
+    "val": 18,
+    "test": 18,
+    "train": 331
+  },
+  "episode_length": {
+    "min": 128.0,
+    "p50": 782.0,
+    "p95": 1448.6,
+    "max": 1886.0,
+    "mean": 829.9673024523161
+  },
+  "returns": {
+    "min": 0.0,
+    "p50": 26.0,
+    "p95": 80.69999999999999,
+    "max": 365.0,
+    "mean": 34.61035422343324
+  },
+  "bricks_removed": {
+    "min": 0.0,
+    "p50": 19.0,
+    "p95": 42.0,
+    "max": 90.0,
+    "mean": 21.42506811989101
+  },
+  "episodes_at_least_removed": {
+    "20": 182,
+    "54": 5,
+    "81": 2,
+    "100": 0
+  },
+  "hit_top_row": 14,
+  "above_wall": 5,
+  "large_refills": 0,
+  "labels": {
+    "all": {
+      "frames": 13735,
+      "ram_present": 13219,
+      "pixel_unique": 13111,
+      "exact_present": 12823,
+      "near_present": 13111,
+      "absent_correct": 516,
+      "ball_2x2": 12789,
+      "ambiguous": 0,
+      "paddle_multiple": 0,
+      "paddle_missing": 0,
+      "paddle_exact": 13733,
+      "paddle_near": 13735,
+      "bricks_exact": 13735,
+      "correct_bits": 1483380,
+      "removed_tp": 338,
+      "removed_fp": 0,
+      "removed_fn": 0
+    },
+    "reset": {
+      "frames": 18,
+      "ram_present": 0,
+      "pixel_unique": 0,
+      "exact_present": 0,
+      "near_present": 0,
+      "absent_correct": 18,
+      "ball_2x2": 0,
+      "ambiguous": 0,
+      "paddle_multiple": 0,
+      "paddle_missing": 0,
+      "paddle_exact": 18,
+      "paddle_near": 18,
+      "bricks_exact": 18,
+      "correct_bits": 1944
+    },
+    "outside_clear_field": {
+      "frames": 2907,
+      "ram_present": 2391,
+      "pixel_unique": 2283,
+      "exact_present": 1995,
+      "near_present": 2283,
+      "absent_correct": 516,
+      "ball_2x2": 1961,
+      "ambiguous": 0,
+      "paddle_multiple": 0,
+      "paddle_missing": 0,
+      "paddle_exact": 2905,
+      "paddle_near": 2907,
+      "bricks_exact": 2907,
+      "correct_bits": 313956
+    },
+    "first_launch": {
+      "frames": 18,
+      "ram_present": 18,
+      "pixel_unique": 18,
+      "exact_present": 18,
+      "near_present": 18,
+      "absent_correct": 0,
+      "ball_2x2": 18,
+      "ambiguous": 0,
+      "paddle_multiple": 0,
+      "paddle_missing": 0,
+      "paddle_exact": 18,
+      "paddle_near": 18,
+      "bricks_exact": 18,
+      "correct_bits": 1944
+    },
+    "clear_field": {
+      "frames": 10828,
+      "ram_present": 10828,
+      "pixel_unique": 10828,
+      "exact_present": 10828,
+      "near_present": 10828,
+      "absent_correct": 0,
+      "ball_2x2": 10828,
+      "ambiguous": 0,
+      "paddle_multiple": 0,
+      "paddle_missing": 0,
+      "paddle_exact": 10828,
+      "paddle_near": 10828,
+      "bricks_exact": 10828,
+      "correct_bits": 1169424
+    },
+    "ordinary": {
+      "frames": 13541,
+      "ram_present": 13129,
+      "pixel_unique": 13021,
+      "exact_present": 12733,
+      "near_present": 13021,
+      "absent_correct": 412,
+      "ball_2x2": 12699,
+      "ambiguous": 0,
+      "paddle_multiple": 0,
+      "paddle_missing": 0,
+      "paddle_exact": 13539,
+      "paddle_near": 13541,
+      "bricks_exact": 13541,
+      "correct_bits": 1462428
+    },
+    "life_loss": {
+      "frames": 72,
+      "ram_present": 4,
+      "pixel_unique": 4,
+      "exact_present": 4,
+      "near_present": 4,
+      "absent_correct": 68,
+      "ball_2x2": 4,
+      "ambiguous": 0,
+      "paddle_multiple": 0,
+      "paddle_missing": 0,
+      "paddle_exact": 72,
+      "paddle_near": 72,
+      "bricks_exact": 72,
+      "correct_bits": 7776
+    },
+    "relaunch": {
+      "frames": 68,
+      "ram_present": 68,
+      "pixel_unique": 68,
+      "exact_present": 68,
+      "near_present": 68,
+      "absent_correct": 0,
+      "ball_2x2": 68,
+      "ambiguous": 0,
+      "paddle_multiple": 0,
+      "paddle_missing": 0,
+      "paddle_exact": 68,
+      "paddle_near": 68,
+      "bricks_exact": 68,
+      "correct_bits": 7344
+    },
+    "terminal": {
+      "frames": 18,
+      "ram_present": 0,
+      "pixel_unique": 0,
+      "exact_present": 0,
+      "near_present": 0,
+      "absent_correct": 18,
+      "ball_2x2": 0,
+      "ambiguous": 0,
+      "paddle_multiple": 0,
+      "paddle_missing": 0,
+      "paddle_exact": 18,
+      "paddle_near": 18,
+      "bricks_exact": 18,
+      "correct_bits": 1944
+    }
+  },
+  "pixel_holdout_episodes": [
+    23,
+    24,
+    55,
+    56,
+    65,
+    69,
+    74,
+    82,
+    90,
+    91,
+    127,
+    170,
+    183,
+    203,
+    222,
+    274,
+    306,
+    337
+  ],
+  "reproduced_games": [
+    56,
+    69,
+    91
+  ],
+  "gifs": [
+    {
+      "file": "replay.gif",
+      "episode": 91,
+      "first_frame": 0,
+      "last_frame": 149,
+      "sha256": "de3716cc0a085f2b9ebc298f40feca7582afe11d8700644ca17037f682bd9789",
+      "frames": 150
+    },
+    {
+      "file": "life-loss-and-relaunch.gif",
+      "episode": 91,
+      "first_frame": 172,
+      "last_frame": 233,
+      "sha256": "857c89fdc0bdc115bb4123618ebe133116b7903bc3aee56f2e333a21680e3674",
+      "frames": 62
+    },
+    {
+      "file": "terminal.gif",
+      "episode": 91,
+      "first_frame": 533,
+      "last_frame": 574,
+      "sha256": "129473b0756dacef565d26e97754f2fb9ce481dded3d29de3d00a19ae861b9c7",
+      "frames": 42
+    },
+    {
+      "file": "depleted-wall.gif",
+      "episode": 69,
+      "first_frame": 1372,
+      "last_frame": 1466,
+      "sha256": "0278650fed33f14f63677de30e51e964e25ca6f20a08d8523fb3a8392bec0eed",
+      "frames": 95
+    }
+  ],
+  "window_splits": {
+    "train": {
+      "total": 274249,
+      "clean": 266706
+    },
+    "val": {
+      "total": 15585,
+      "clean": 15187
+    },
+    "test": {
+      "total": 13663,
+      "clean": 13247
+    }
+  }
+}

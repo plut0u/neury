@@ -1,0 +1,53 @@
+{
+  "ordinary": {
+    "paddle": {
+      "n": 87,
+      "accuracy": 0.6091954022988506
+    },
+    "brick": {
+      "n": 87,
+      "accuracy": 0.9998935717326521,
+      "balanced": 0.9992248062015504,
+      "exact": 0.9885057471264368,
+      "cut": 0.5
+    },
+    "ball": {
+      "n": 87,
+      "accuracy": 0.022988505747126436
+    }
+  },
+  "events": {
+    "paddle": {
+      "n": 32,
+      "accuracy": 0.5625
+    },
+    "brick": {
+      "n": 32,
+      "accuracy": 1.0,
+      "balanced": 1.0,
+      "exact": 1.0,
+      "cut": 0.5
+    },
+    "ball": {
+      "n": 23,
+      "accuracy": 0.0
+    }
+  },
+  "above_calibration": {
+    "paddle": {
+      "n": 32,
+      "accuracy": 0.6875
+    },
+    "brick": {
+      "n": 32,
+      "accuracy": 0.9979745370370371,
+      "balanced": 0.9980381165919283,
+      "exact": 0.78125,
+      "cut": 0.5
+    },
+    "ball": {
+      "n": 32,
+      "accuracy": 0.0
+    }
+  }
+}

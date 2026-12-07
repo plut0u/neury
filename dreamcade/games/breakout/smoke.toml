@@ -1,0 +1,16 @@
+data = "data/breakout"
+out = "runs/breakout-smoke"
+widths = [8, 16, 24]
+batch = 2
+lr = 0.001
+steps = 12
+save_every = 256
+save_seconds = 300
+eval_every = 512
+log_every = 2
+seed = 31415
+compile = false
+ema = 0.95
+context_noise = 0.20
+
+action_conditioning = "history"

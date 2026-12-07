@@ -1,0 +1,64 @@
+{
+  "numeric_crop_check": {
+    "shape": [
+      88,
+      144,
+      3
+    ],
+    "clear_frames_checked": 1934,
+    "clear_ball_min_wh": [
+      2,
+      2
+    ],
+    "policy_sha256": "718999621f9c42b5af6b96f890a13c5d3300c4502c5d14e4afc9d7b31206abac",
+    "pilot_manifest_sha256": "428ff81446aafd2e3019acb26208d92d0bce51252780fcfa942675eab80d8709",
+    "reviewed": true
+  },
+  "benchmark": {
+    "model": "untrained speed check",
+    "widths": [
+      32,
+      64,
+      96
+    ],
+    "parameters": 683299,
+    "shape": [
+      88,
+      144,
+      3
+    ],
+    "moves": 200,
+    "device": "mps",
+    "display": "cocoa",
+    "fps": 33.555355206128425,
+    "median_ms": 29.49383354280144,
+    "p95_ms": 32.59047702886164,
+    "steps": 3,
+    "retries": 0
+  },
+  "smoke_step": 12,
+  "verified_gif_frames": 349,
+  "calibration_challenge": {
+    "screened": 96,
+    "selected": true,
+    "seed": 140091,
+    "score": 286,
+    "min_remaining": 35,
+    "counts": {
+      "total": 1651,
+      "visible": 1628,
+      "near": 1600,
+      "upper": 108,
+      "upper_near": 106,
+      "brick": 1651,
+      "paddle": 1650
+    }
+  },
+  "independent_challenge": {
+    "screened": 192,
+    "selected": false
+  },
+  "rom": "376323f051c3c373c887fd83abead39d87d844ff283d435f4addbfc1710c6fd5",
+  "policy": "718999621f9c42b5af6b96f890a13c5d3300c4502c5d14e4afc9d7b31206abac",
+  "manifest": "446478370b672b217ef0195942ca31ca4001b7bd8de6b3142e8ccb03a75cb595"
+}

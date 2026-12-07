@@ -26,8 +26,11 @@ class Block(nn.Module):
 
 
 class UNet(nn.Module):
-    def __init__(self, widths):
+    def __init__(self, widths, *, action_conditioning="history"):
         super().__init__()
+        if action_conditioning not in ("history", "current"):
+            raise ValueError(f"unknown action conditioning: {action_conditioning}")
+        self.action_conditioning = action_conditioning
         a, b, c = widths
         e = 4 * a
         self.register_buffer("freq", torch.exp(torch.linspace(0, math.log(1000), 16)))
@@ -43,6 +46,22 @@ class UNet(nn.Module):
             nn.GroupNorm(math.gcd(8, a), a), nn.SiLU(), nn.Conv2d(a, 3, 3, padding=1)
         )
 
+    @classmethod
+    def from_config(cls, cfg):
+        # Checkpoints written before the ablation always used the four-action stack.
+        return cls(
+            cfg["widths"], action_conditioning=cfg.get("action_conditioning", "history")
+        )
+
+    def action_features(self, actions):
+        if self.action_conditioning == "current":
+            # Preserve the original projection, parameter count and seed initialization.
+            # Historical IDs never reach the embedding, even during the first training step.
+            return F.pad(
+                self.actions(actions[:, -1]), (3 * self.actions.embedding_dim, 0)
+            )
+        return self.actions(actions).flatten(1)
+
     def forward(self, x, actions, sigma, ctx_noise):
         def embed(v):
             v = v[:, None] * self.freq
@@ -53,7 +72,7 @@ class UNet(nn.Module):
                 [
                     embed(sigma.log() * 0.25),
                     embed(ctx_noise),
-                    self.actions(actions).flatten(1),
+                    self.action_features(actions),
                 ],
                 dim=1,
             )
@@ -97,11 +116,13 @@ def edm_loss(net, ctx, actions, target, rng, context_noise):
 
 
 @torch.inference_mode()
-def generate(net, ctx, actions, rng=None, initial=None):
+def generate(net, ctx, actions, rng=None, initial=None, *, steps=3):
+    if steps < 2:
+        raise ValueError("Euler sampling needs at least two positive noise levels")
     n = len(ctx)
     levels = [
-        (5 ** (1 / 7) + (i / 2) * (0.002 ** (1 / 7) - 5 ** (1 / 7))) ** 7
-        for i in range(3)
+        (5 ** (1 / 7) + (i / (steps - 1)) * (0.002 ** (1 / 7) - 5 ** (1 / 7))) ** 7
+        for i in range(steps)
     ]
     x = (randn(ctx[:, -1].shape, ctx, rng) if initial is None else initial) * levels[0]
     aug = ctx.new_zeros(n)

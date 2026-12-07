@@ -1,0 +1,8692 @@
+{
+  "checkpoint_sha256": "c0f07ce0f9adb831005c4d2d0fb1a9c486ed8634ae767b2c89d25d3b559538e5",
+  "case_sha256": "01fa8294e73725df4c1cc45526bbc0bf260e7658b0a2d939a61fc158902a11b4",
+  "steps": 3,
+  "retries": 0,
+  "ordinary": {
+    "model": {
+      "n": 1024,
+      "ball_accuracy": 0.9736328125,
+      "paddle_accuracy": 0.998046875,
+      "brick_board_accuracy": 0.99609375,
+      "removal_f1": 0.8181818181818182,
+      "counts": {
+        "ball": 997,
+        "visible": 1024,
+        "paddle": 1022,
+        "board": 1020,
+        "tp": 9,
+        "fp": 0,
+        "fn": 4,
+        "missing_ball": 11,
+        "duplicate_ball": 5,
+        "missing_paddle": 0,
+        "duplicate_paddle": 0
+      }
+    },
+    "simulator": {
+      "n": 1024,
+      "ball_accuracy": 0.9951171875,
+      "paddle_accuracy": 1.0,
+      "brick_board_accuracy": 1.0,
+      "removal_f1": 1.0,
+      "counts": {
+        "ball": 1019,
+        "visible": 1024,
+        "paddle": 1024,
+        "board": 1024,
+        "tp": 13,
+        "fp": 0,
+        "fn": 0,
+        "missing_ball": 5,
+        "duplicate_ball": 0,
+        "missing_paddle": 0,
+        "duplicate_paddle": 0
+      }
+    },
+    "copy_last": {
+      "n": 1024,
+      "ball_accuracy": 0.0029296875,
+      "paddle_accuracy": 0.57421875,
+      "brick_board_accuracy": 0.9873046875,
+      "removal_f1": 0.0,
+      "counts": {
+        "ball": 3,
+        "visible": 1024,
+        "paddle": 588,
+        "board": 1011,
+        "tp": 0,
+        "fp": 0,
+        "fn": 13,
+        "missing_ball": 2,
+        "duplicate_ball": 0,
+        "missing_paddle": 0,
+        "duplicate_paddle": 0
+      }
+    },
+    "action_shuffle": {
+      "n": 1024,
+      "ball_accuracy": 0.970703125,
+      "paddle_accuracy": 0.5615234375,
+      "brick_board_accuracy": 0.9970703125,
+      "removal_f1": 0.8695652173913043,
+      "counts": {
+        "ball": 994,
+        "visible": 1024,
+        "paddle": 575,
+        "board": 1021,
+        "tp": 10,
+        "fp": 0,
+        "fn": 3,
+        "missing_ball": 15,
+        "duplicate_ball": 4,
+        "missing_paddle": 0,
+        "duplicate_paddle": 0
+      }
+    }
+  },
+  "ordinary_removals": {
+    "model": {
+      "n": 180,
+      "ball_accuracy": 0.9444444444444444,
+      "paddle_accuracy": 1.0,
+      "brick_board_accuracy": 0.7833333333333333,
+      "removal_f1": 0.8676923076923077,
+      "counts": {
+        "ball": 170,
+        "visible": 180,
+        "paddle": 180,
+        "board": 141,
+        "tp": 141,
+        "fp": 4,
+        "fn": 39,
+        "missing_ball": 2,
+        "duplicate_ball": 7,
+        "missing_paddle": 0,
+        "duplicate_paddle": 0
+      }
+    },
+    "simulator": {
+      "n": 180,
+      "ball_accuracy": 1.0,
+      "paddle_accuracy": 1.0,
+      "brick_board_accuracy": 1.0,
+      "removal_f1": 1.0,
+      "counts": {
+        "ball": 180,
+        "visible": 180,
+        "paddle": 180,
+        "board": 180,
+        "tp": 180,
+        "fp": 0,
+        "fn": 0,
+        "missing_ball": 0,
+        "duplicate_ball": 0,
+        "missing_paddle": 0,
+        "duplicate_paddle": 0
+      }
+    },
+    "copy_last": {
+      "n": 180,
+      "ball_accuracy": 0.06666666666666667,
+      "paddle_accuracy": 0.6444444444444445,
+      "brick_board_accuracy": 0.0,
+      "removal_f1": 0.0,
+      "counts": {
+        "ball": 12,
+        "visible": 180,
+        "paddle": 116,
+        "board": 0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 180,
+        "missing_ball": 0,
+        "duplicate_ball": 0,
+        "missing_paddle": 0,
+        "duplicate_paddle": 0
+      }
+    }
+  },
+  "above_wall_diagnostic": {
+    "model": {
+      "n": 0,
+      "ball_accuracy": null,
+      "paddle_accuracy": null,
+      "brick_board_accuracy": null,
+      "removal_f1": null
+    },
+    "simulator": {
+      "n": 0,
+      "ball_accuracy": null,
+      "paddle_accuracy": null,
+      "brick_board_accuracy": null,
+      "removal_f1": null
+    },
+    "copy_last": {
+      "n": 0,
+      "ball_accuracy": null,
+      "paddle_accuracy": null,
+      "brick_board_accuracy": null,
+      "removal_f1": null
+    }
+  },
+  "life_or_launch_diagnostic": {
+    "model": {
+      "n": 64,
+      "ball_accuracy": 0.7708333333333334,
+      "paddle_accuracy": 0.953125,
+      "brick_board_accuracy": 1.0,
+      "removal_f1": null,
+      "counts": {
+        "ball": 37,
+        "visible": 48,
+        "paddle": 61,
+        "board": 64,
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "missing_ball": 27,
+        "duplicate_ball": 0,
+        "missing_paddle": 0,
+        "duplicate_paddle": 0
+      }
+    },
+    "simulator": {
+      "n": 64,
+      "ball_accuracy": 1.0,
+      "paddle_accuracy": 1.0,
+      "brick_board_accuracy": 1.0,
+      "removal_f1": null,
+      "counts": {
+        "ball": 48,
+        "visible": 48,
+        "paddle": 64,
+        "board": 64,
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "missing_ball": 16,
+        "duplicate_ball": 0,
+        "missing_paddle": 0,
+        "duplicate_paddle": 0
+      }
+    },
+    "copy_last": {
+      "n": 64,
+      "ball_accuracy": 0.0,
+      "paddle_accuracy": 0.640625,
+      "brick_board_accuracy": 1.0,
+      "removal_f1": null,
+      "counts": {
+        "ball": 0,
+        "visible": 48,
+        "paddle": 41,
+        "board": 64,
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "missing_ball": 27,
+        "duplicate_ball": 0,
+        "missing_paddle": 0,
+        "duplicate_paddle": 0
+      }
+    }
+  },
+  "life_loss": {
+    "model": {
+      "n": 64,
+      "ball_accuracy": 0.631578947368421,
+      "paddle_accuracy": 0.953125,
+      "brick_board_accuracy": 1.0,
+      "removal_f1": null,
+      "counts": {
+        "ball": 24,
+        "visible": 38,
+        "paddle": 61,
+        "board": 64,
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "missing_ball": 40,
+        "duplicate_ball": 0,
+        "missing_paddle": 0,
+        "duplicate_paddle": 0
+      }
+    },
+    "simulator": {
+      "n": 64,
+      "ball_accuracy": 1.0,
+      "paddle_accuracy": 1.0,
+      "brick_board_accuracy": 1.0,
+      "removal_f1": null,
+      "counts": {
+        "ball": 38,
+        "visible": 38,
+        "paddle": 64,
+        "board": 64,
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "missing_ball": 26,
+        "duplicate_ball": 0,
+        "missing_paddle": 0,
+        "duplicate_paddle": 0
+      }
+    },
+    "copy_last": {
+      "n": 64,
+      "ball_accuracy": 0.0,
+      "paddle_accuracy": 0.625,
+      "brick_board_accuracy": 1.0,
+      "removal_f1": null,
+      "counts": {
+        "ball": 0,
+        "visible": 38,
+        "paddle": 40,
+        "board": 64,
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "missing_ball": 40,
+        "duplicate_ball": 0,
+        "missing_paddle": 0,
+        "duplicate_paddle": 0
+      }
+    }
+  },
+  "relaunch": {
+    "model": {
+      "n": 64,
+      "ball_accuracy": 0.796875,
+      "paddle_accuracy": 0.921875,
+      "brick_board_accuracy": 1.0,
+      "removal_f1": null,
+      "counts": {
+        "ball": 51,
+        "visible": 64,
+        "paddle": 59,
+        "board": 64,
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "missing_ball": 13,
+        "duplicate_ball": 0,
+        "missing_paddle": 0,
+        "duplicate_paddle": 0
+      }
+    },
+    "simulator": {
+      "n": 64,
+      "ball_accuracy": 1.0,
+      "paddle_accuracy": 1.0,
+      "brick_board_accuracy": 1.0,
+      "removal_f1": null,
+      "counts": {
+        "ball": 64,
+        "visible": 64,
+        "paddle": 64,
+        "board": 64,
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "missing_ball": 0,
+        "duplicate_ball": 0,
+        "missing_paddle": 0,
+        "duplicate_paddle": 0
+      }
+    },
+    "copy_last": {
+      "n": 64,
+      "ball_accuracy": 0.0,
+      "paddle_accuracy": 0.6875,
+      "brick_board_accuracy": 1.0,
+      "removal_f1": null,
+      "counts": {
+        "ball": 0,
+        "visible": 64,
+        "paddle": 44,
+        "board": 64,
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "missing_ball": 13,
+        "duplicate_ball": 0,
+        "missing_paddle": 0,
+        "duplicate_paddle": 0
+      }
+    }
+  },
+  "terminal": {
+    "model": {
+      "n": 18,
+      "ball_accuracy": null,
+      "paddle_accuracy": 0.7222222222222222,
+      "brick_board_accuracy": 1.0,
+      "removal_f1": null,
+      "counts": {
+        "ball": 0,
+        "visible": 0,
+        "paddle": 13,
+        "board": 18,
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "missing_ball": 18,
+        "duplicate_ball": 0,
+        "missing_paddle": 0,
+        "duplicate_paddle": 0
+      }
+    },
+    "simulator": {
+      "n": 18,
+      "ball_accuracy": null,
+      "paddle_accuracy": 1.0,
+      "brick_board_accuracy": 1.0,
+      "removal_f1": null,
+      "counts": {
+        "ball": 0,
+        "visible": 0,
+        "paddle": 18,
+        "board": 18,
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "missing_ball": 18,
+        "duplicate_ball": 0,
+        "missing_paddle": 0,
+        "duplicate_paddle": 0
+      }
+    },
+    "copy_last": {
+      "n": 18,
+      "ball_accuracy": null,
+      "paddle_accuracy": 0.5,
+      "brick_board_accuracy": 1.0,
+      "removal_f1": null,
+      "counts": {
+        "ball": 0,
+        "visible": 0,
+        "paddle": 9,
+        "board": 18,
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "missing_ball": 18,
+        "duplicate_ball": 0,
+        "missing_paddle": 0,
+        "duplicate_paddle": 0
+      }
+    }
+  },
+  "above_wall_calibration_only": {
+    "model": {
+      "n": 32,
+      "ball_accuracy": 0.25,
+      "paddle_accuracy": 1.0,
+      "brick_board_accuracy": 0.90625,
+      "removal_f1": 0.7692307692307693,
+      "counts": {
+        "ball": 8,
+        "visible": 32,
+        "paddle": 32,
+        "board": 29,
+        "tp": 5,
+        "fp": 1,
+        "fn": 2,
+        "missing_ball": 15,
+        "duplicate_ball": 1,
+        "missing_paddle": 0,
+        "duplicate_paddle": 0
+      }
+    },
+    "simulator": {
+      "n": 32,
+      "ball_accuracy": 1.0,
+      "paddle_accuracy": 1.0,
+      "brick_board_accuracy": 1.0,
+      "removal_f1": 1.0,
+      "counts": {
+        "ball": 32,
+        "visible": 32,
+        "paddle": 32,
+        "board": 32,
+        "tp": 7,
+        "fp": 0,
+        "fn": 0,
+        "missing_ball": 0,
+        "duplicate_ball": 0,
+        "missing_paddle": 0,
+        "duplicate_paddle": 0
+      }
+    },
+    "copy_last": {
+      "n": 32,
+      "ball_accuracy": 0.0,
+      "paddle_accuracy": 0.71875,
+      "brick_board_accuracy": 0.78125,
+      "removal_f1": 0.0,
+      "counts": {
+        "ball": 0,
+        "visible": 32,
+        "paddle": 23,
+        "board": 25,
+        "tp": 0,
+        "fp": 0,
+        "fn": 7,
+        "missing_ball": 5,
+        "duplicate_ball": 0,
+        "missing_paddle": 0,
+        "duplicate_paddle": 0
+      }
+    }
+  },
+  "model": {
+    "1": {
+      "n": 96,
+      "valid": 93,
+      "ball": 93,
+      "paddle": 96,
+      "bricks": 96,
+      "all": 93
+    },
+    "4": {
+      "n": 96,
+      "valid": 88,
+      "ball": 88,
+      "paddle": 95,
+      "bricks": 96,
+      "all": 88
+    },
+    "8": {
+      "n": 96,
+      "valid": 85,
+      "ball": 85,
+      "paddle": 92,
+      "bricks": 95,
+      "all": 82
+    },
+    "16": {
+      "n": 96,
+      "valid": 68,
+      "ball": 58,
+      "paddle": 89,
+      "bricks": 91,
+      "all": 54
+    },
+    "32": {
+      "n": 96,
+      "valid": 45,
+      "ball": 34,
+      "paddle": 82,
+      "bricks": 64,
+      "all": 30
+    }
+  },
+  "simulator": {
+    "1": {
+      "n": 96,
+      "valid": 94,
+      "ball": 95,
+      "paddle": 96,
+      "bricks": 96,
+      "all": 95
+    },
+    "4": {
+      "n": 96,
+      "valid": 93,
+      "ball": 94,
+      "paddle": 96,
+      "bricks": 96,
+      "all": 94
+    },
+    "8": {
+      "n": 96,
+      "valid": 93,
+      "ball": 94,
+      "paddle": 96,
+      "bricks": 96,
+      "all": 94
+    },
+    "16": {
+      "n": 96,
+      "valid": 85,
+      "ball": 86,
+      "paddle": 96,
+      "bricks": 96,
+      "all": 86
+    },
+    "32": {
+      "n": 96,
+      "valid": 78,
+      "ball": 79,
+      "paddle": 96,
+      "bricks": 96,
+      "all": 79
+    }
+  },
+  "model_on_simulator_valid": {
+    "1": {
+      "n": 78,
+      "valid": 76,
+      "ball": 76,
+      "paddle": 78,
+      "bricks": 78,
+      "all": 76
+    },
+    "4": {
+      "n": 78,
+      "valid": 72,
+      "ball": 72,
+      "paddle": 77,
+      "bricks": 78,
+      "all": 72
+    },
+    "8": {
+      "n": 78,
+      "valid": 70,
+      "ball": 70,
+      "paddle": 74,
+      "bricks": 77,
+      "all": 67
+    },
+    "16": {
+      "n": 78,
+      "valid": 61,
+      "ball": 53,
+      "paddle": 71,
+      "bricks": 74,
+      "all": 50
+    },
+    "32": {
+      "n": 78,
+      "valid": 44,
+      "ball": 33,
+      "paddle": 66,
+      "bricks": 50,
+      "all": 29
+    }
+  },
+  "changed_rollouts": {
+    "sim_valid": [
+      {
+        "start": 104975,
+        "old": 0,
+        "new": 1
+      },
+      {
+        "start": 105155,
+        "old": 0,
+        "new": 1
+      }
+    ],
+    "valid": []
+  },
+  "model_cases": [
+    {
+      "start": 19967,
+      "episode": 23,
+      "first_invalid": null,
+      "through": {
+        "1": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "4": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "8": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "16": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "32": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        }
+      }
+    },
+    {
+      "start": 19987,
+      "episode": 23,
+      "first_invalid": 16,
+      "through": {
+        "1": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "4": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "8": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "16": {
+          "valid": 0,
+          "ball": 0,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 0
+        },
+        "32": {
+          "valid": 0,
+          "ball": 0,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 0
+        }
+      }
+    },
+    {
+      "start": 20022,
+      "episode": 23,
+      "first_invalid": null,
+      "through": {
+        "1": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "4": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "8": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "16": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "32": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        }
+      }
+    },
+    {
+      "start": 20045,
+      "episode": 23,
+      "first_invalid": null,
+      "through": {
+        "1": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "4": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "8": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "16": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "32": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        }
+      }
+    },
+    {
+      "start": 20154,
+      "episode": 23,
+      "first_invalid": 13,
+      "through": {
+        "1": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "4": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "8": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "16": {
+          "valid": 0,
+          "ball": 0,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 0
+        },
+        "32": {
+          "valid": 0,
+          "ball": 0,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 0
+        }
+      }
+    },
+    {
+      "start": 20346,
+      "episode": 23,
+      "first_invalid": null,
+      "through": {
+        "1": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "4": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "8": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "16": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "32": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        }
+      }
+    },
+    {
+      "start": 20422,
+      "episode": 23,
+      "first_invalid": 4,
+      "through": {
+        "1": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "4": {
+          "valid": 0,
+          "ball": 0,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 0
+        },
+        "8": {
+          "valid": 0,
+          "ball": 0,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 0
+        },
+        "16": {
+          "valid": 0,
+          "ball": 0,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 0
+        },
+        "32": {
+          "valid": 0,
+          "ball": 0,
+          "paddle": 1,
+          "bricks": 0,
+          "all": 0
+        }
+      }
+    },
+    {
+      "start": 20798,
+      "episode": 23,
+      "first_invalid": 25,
+      "through": {
+        "1": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "4": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "8": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "16": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "32": {
+          "valid": 0,
+          "ball": 0,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 0
+        }
+      }
+    },
+    {
+      "start": 22487,
+      "episode": 24,
+      "first_invalid": null,
+      "through": {
+        "1": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "4": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "8": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "16": {
+          "valid": 1,
+          "ball": 0,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 0
+        },
+        "32": {
+          "valid": 1,
+          "ball": 0,
+          "paddle": 1,
+          "bricks": 0,
+          "all": 0
+        }
+      }
+    },
+    {
+      "start": 22495,
+      "episode": 24,
+      "first_invalid": 27,
+      "through": {
+        "1": {
+          "valid": 1,
+          "ball": 0,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 0
+        },
+        "4": {
+          "valid": 1,
+          "ball": 0,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 0
+        },
+        "8": {
+          "valid": 1,
+          "ball": 0,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 0
+        },
+        "16": {
+          "valid": 1,
+          "ball": 0,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 0
+        },
+        "32": {
+          "valid": 0,
+          "ball": 0,
+          "paddle": 1,
+          "bricks": 0,
+          "all": 0
+        }
+      }
+    },
+    {
+      "start": 22509,
+      "episode": 24,
+      "first_invalid": 28,
+      "through": {
+        "1": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "4": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "8": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "16": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "32": {
+          "valid": 0,
+          "ball": 0,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 0
+        }
+      }
+    },
+    {
+      "start": 22703,
+      "episode": 24,
+      "first_invalid": 11,
+      "through": {
+        "1": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "4": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "8": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "16": {
+          "valid": 0,
+          "ball": 0,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 0
+        },
+        "32": {
+          "valid": 0,
+          "ball": 0,
+          "paddle": 1,
+          "bricks": 0,
+          "all": 0
+        }
+      }
+    },
+    {
+      "start": 22712,
+      "episode": 24,
+      "first_invalid": 2,
+      "through": {
+        "1": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "4": {
+          "valid": 0,
+          "ball": 0,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 0
+        },
+        "8": {
+          "valid": 0,
+          "ball": 0,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 0
+        },
+        "16": {
+          "valid": 0,
+          "ball": 0,
+          "paddle": 1,
+          "bricks": 0,
+          "all": 0
+        },
+        "32": {
+          "valid": 0,
+          "ball": 0,
+          "paddle": 1,
+          "bricks": 0,
+          "all": 0
+        }
+      }
+    },
+    {
+      "start": 22926,
+      "episode": 24,
+      "first_invalid": null,
+      "through": {
+        "1": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "4": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "8": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "16": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "32": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        }
+      }
+    },
+    {
+      "start": 22977,
+      "episode": 24,
+      "first_invalid": null,
+      "through": {
+        "1": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "4": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "8": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "16": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "32": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        }
+      }
+    },
+    {
+      "start": 23041,
+      "episode": 24,
+      "first_invalid": null,
+      "through": {
+        "1": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "4": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "8": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "16": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "32": {
+          "valid": 1,
+          "ball": 0,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 0
+        }
+      }
+    },
+    {
+      "start": 23379,
+      "episode": 24,
+      "first_invalid": 15,
+      "through": {
+        "1": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "4": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "8": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "16": {
+          "valid": 0,
+          "ball": 0,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 0
+        },
+        "32": {
+          "valid": 0,
+          "ball": 0,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 0
+        }
+      }
+    },
+    {
+      "start": 47266,
+      "episode": 55,
+      "first_invalid": null,
+      "through": {
+        "1": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "4": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "8": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "16": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "32": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        }
+      }
+    },
+    {
+      "start": 47284,
+      "episode": 55,
+      "first_invalid": null,
+      "through": {
+        "1": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "4": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "8": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "16": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "32": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        }
+      }
+    },
+    {
+      "start": 47293,
+      "episode": 55,
+      "first_invalid": null,
+      "through": {
+        "1": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "4": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "8": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "16": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "32": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        }
+      }
+    },
+    {
+      "start": 47395,
+      "episode": 55,
+      "first_invalid": null,
+      "through": {
+        "1": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "4": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "8": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 0,
+          "bricks": 1,
+          "all": 0
+        },
+        "16": {
+          "valid": 1,
+          "ball": 0,
+          "paddle": 0,
+          "bricks": 1,
+          "all": 0
+        },
+        "32": {
+          "valid": 1,
+          "ball": 0,
+          "paddle": 0,
+          "bricks": 0,
+          "all": 0
+        }
+      }
+    },
+    {
+      "start": 47571,
+      "episode": 55,
+      "first_invalid": null,
+      "through": {
+        "1": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "4": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "8": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "16": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "32": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        }
+      }
+    },
+    {
+      "start": 47607,
+      "episode": 55,
+      "first_invalid": 20,
+      "through": {
+        "1": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "4": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "8": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "16": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "32": {
+          "valid": 0,
+          "ball": 0,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 0
+        }
+      }
+    },
+    {
+      "start": 49585,
+      "episode": 56,
+      "first_invalid": null,
+      "through": {
+        "1": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "4": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "8": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "16": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "32": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        }
+      }
+    },
+    {
+      "start": 49588,
+      "episode": 56,
+      "first_invalid": 27,
+      "through": {
+        "1": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "4": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "8": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "16": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "32": {
+          "valid": 0,
+          "ball": 0,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 0
+        }
+      }
+    },
+    {
+      "start": 49638,
+      "episode": 56,
+      "first_invalid": 25,
+      "through": {
+        "1": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "4": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "8": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "16": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "32": {
+          "valid": 0,
+          "ball": 0,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 0
+        }
+      }
+    },
+    {
+      "start": 49653,
+      "episode": 56,
+      "first_invalid": 10,
+      "through": {
+        "1": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "4": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "8": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "16": {
+          "valid": 0,
+          "ball": 0,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 0
+        },
+        "32": {
+          "valid": 0,
+          "ball": 0,
+          "paddle": 1,
+          "bricks": 0,
+          "all": 0
+        }
+      }
+    },
+    {
+      "start": 49983,
+      "episode": 56,
+      "first_invalid": 15,
+      "through": {
+        "1": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "4": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "8": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "16": {
+          "valid": 0,
+          "ball": 0,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 0
+        },
+        "32": {
+          "valid": 0,
+          "ball": 0,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 0
+        }
+      }
+    },
+    {
+      "start": 50001,
+      "episode": 56,
+      "first_invalid": 18,
+      "through": {
+        "1": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "4": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "8": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "16": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "32": {
+          "valid": 0,
+          "ball": 0,
+          "paddle": 0,
+          "bricks": 1,
+          "all": 0
+        }
+      }
+    },
+    {
+      "start": 50106,
+      "episode": 56,
+      "first_invalid": 10,
+      "through": {
+        "1": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "4": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "8": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "16": {
+          "valid": 0,
+          "ball": 0,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 0
+        },
+        "32": {
+          "valid": 0,
+          "ball": 0,
+          "paddle": 0,
+          "bricks": 1,
+          "all": 0
+        }
+      }
+    },
+    {
+      "start": 53070,
+      "episode": 65,
+      "first_invalid": null,
+      "through": {
+        "1": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "4": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "8": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "16": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "32": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        }
+      }
+    },
+    {
+      "start": 53121,
+      "episode": 65,
+      "first_invalid": null,
+      "through": {
+        "1": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "4": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "8": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "16": {
+          "valid": 1,
+          "ball": 0,
+          "paddle": 0,
+          "bricks": 1,
+          "all": 0
+        },
+        "32": {
+          "valid": 1,
+          "ball": 0,
+          "paddle": 0,
+          "bricks": 0,
+          "all": 0
+        }
+      }
+    },
+    {
+      "start": 53167,
+      "episode": 65,
+      "first_invalid": null,
+      "through": {
+        "1": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "4": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "8": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "16": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "32": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        }
+      }
+    },
+    {
+      "start": 53202,
+      "episode": 65,
+      "first_invalid": null,
+      "through": {
+        "1": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "4": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "8": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "16": {
+          "valid": 1,
+          "ball": 0,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 0
+        },
+        "32": {
+          "valid": 1,
+          "ball": 0,
+          "paddle": 1,
+          "bricks": 0,
+          "all": 0
+        }
+      }
+    },
+    {
+      "start": 63130,
+      "episode": 69,
+      "first_invalid": null,
+      "through": {
+        "1": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "4": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "8": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "16": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "32": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        }
+      }
+    },
+    {
+      "start": 63165,
+      "episode": 69,
+      "first_invalid": null,
+      "through": {
+        "1": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "4": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "8": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "16": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "32": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        }
+      }
+    },
+    {
+      "start": 63295,
+      "episode": 69,
+      "first_invalid": 7,
+      "through": {
+        "1": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "4": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "8": {
+          "valid": 0,
+          "ball": 0,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 0
+        },
+        "16": {
+          "valid": 0,
+          "ball": 0,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 0
+        },
+        "32": {
+          "valid": 0,
+          "ball": 0,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 0
+        }
+      }
+    },
+    {
+      "start": 63298,
+      "episode": 69,
+      "first_invalid": 18,
+      "through": {
+        "1": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "4": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "8": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "16": {
+          "valid": 1,
+          "ball": 0,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 0
+        },
+        "32": {
+          "valid": 0,
+          "ball": 0,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 0
+        }
+      }
+    },
+    {
+      "start": 63365,
+      "episode": 69,
+      "first_invalid": null,
+      "through": {
+        "1": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "4": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "8": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "16": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "32": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 0,
+          "bricks": 0,
+          "all": 0
+        }
+      }
+    },
+    {
+      "start": 63399,
+      "episode": 69,
+      "first_invalid": 12,
+      "through": {
+        "1": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "4": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "8": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "16": {
+          "valid": 0,
+          "ball": 0,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 0
+        },
+        "32": {
+          "valid": 0,
+          "ball": 0,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 0
+        }
+      }
+    },
+    {
+      "start": 63973,
+      "episode": 69,
+      "first_invalid": 20,
+      "through": {
+        "1": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "4": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "8": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "16": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "32": {
+          "valid": 0,
+          "ball": 0,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 0
+        }
+      }
+    },
+    {
+      "start": 64027,
+      "episode": 69,
+      "first_invalid": 19,
+      "through": {
+        "1": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "4": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "8": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "16": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "32": {
+          "valid": 0,
+          "ball": 0,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 0
+        }
+      }
+    },
+    {
+      "start": 64095,
+      "episode": 69,
+      "first_invalid": 1,
+      "through": {
+        "1": {
+          "valid": 0,
+          "ball": 0,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 0
+        },
+        "4": {
+          "valid": 0,
+          "ball": 0,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 0
+        },
+        "8": {
+          "valid": 0,
+          "ball": 0,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 0
+        },
+        "16": {
+          "valid": 0,
+          "ball": 0,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 0
+        },
+        "32": {
+          "valid": 0,
+          "ball": 0,
+          "paddle": 1,
+          "bricks": 0,
+          "all": 0
+        }
+      }
+    },
+    {
+      "start": 64107,
+      "episode": 69,
+      "first_invalid": 22,
+      "through": {
+        "1": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "4": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "8": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "16": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "32": {
+          "valid": 0,
+          "ball": 0,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 0
+        }
+      }
+    },
+    {
+      "start": 64183,
+      "episode": 69,
+      "first_invalid": null,
+      "through": {
+        "1": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "4": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "8": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "16": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "32": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        }
+      }
+    },
+    {
+      "start": 64190,
+      "episode": 69,
+      "first_invalid": null,
+      "through": {
+        "1": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "4": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "8": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "16": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "32": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        }
+      }
+    },
+    {
+      "start": 66390,
+      "episode": 74,
+      "first_invalid": 9,
+      "through": {
+        "1": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "4": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "8": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "16": {
+          "valid": 0,
+          "ball": 0,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 0
+        },
+        "32": {
+          "valid": 0,
+          "ball": 0,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 0
+        }
+      }
+    },
+    {
+      "start": 66398,
+      "episode": 74,
+      "first_invalid": null,
+      "through": {
+        "1": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "4": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "8": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "16": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "32": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        }
+      }
+    },
+    {
+      "start": 66796,
+      "episode": 74,
+      "first_invalid": null,
+      "through": {
+        "1": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "4": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "8": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "16": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "32": {
+          "valid": 1,
+          "ball": 0,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 0
+        }
+      }
+    },
+    {
+      "start": 68250,
+      "episode": 82,
+      "first_invalid": null,
+      "through": {
+        "1": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "4": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "8": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "16": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "32": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        }
+      }
+    },
+    {
+      "start": 68339,
+      "episode": 82,
+      "first_invalid": null,
+      "through": {
+        "1": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "4": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "8": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "16": {
+          "valid": 1,
+          "ball": 0,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 0
+        },
+        "32": {
+          "valid": 1,
+          "ball": 0,
+          "paddle": 1,
+          "bricks": 0,
+          "all": 0
+        }
+      }
+    },
+    {
+      "start": 68418,
+      "episode": 82,
+      "first_invalid": 9,
+      "through": {
+        "1": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "4": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "8": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "16": {
+          "valid": 0,
+          "ball": 0,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 0
+        },
+        "32": {
+          "valid": 0,
+          "ball": 0,
+          "paddle": 1,
+          "bricks": 0,
+          "all": 0
+        }
+      }
+    },
+    {
+      "start": 68421,
+      "episode": 82,
+      "first_invalid": 8,
+      "through": {
+        "1": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "4": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "8": {
+          "valid": 0,
+          "ball": 0,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 0
+        },
+        "16": {
+          "valid": 0,
+          "ball": 0,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 0
+        },
+        "32": {
+          "valid": 0,
+          "ball": 0,
+          "paddle": 1,
+          "bricks": 0,
+          "all": 0
+        }
+      }
+    },
+    {
+      "start": 68700,
+      "episode": 82,
+      "first_invalid": null,
+      "through": {
+        "1": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "4": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "8": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "16": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "32": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        }
+      }
+    },
+    {
+      "start": 74149,
+      "episode": 90,
+      "first_invalid": null,
+      "through": {
+        "1": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "4": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "8": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "16": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "32": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        }
+      }
+    },
+    {
+      "start": 74372,
+      "episode": 90,
+      "first_invalid": 1,
+      "through": {
+        "1": {
+          "valid": 0,
+          "ball": 0,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 0
+        },
+        "4": {
+          "valid": 0,
+          "ball": 0,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 0
+        },
+        "8": {
+          "valid": 0,
+          "ball": 0,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 0
+        },
+        "16": {
+          "valid": 0,
+          "ball": 0,
+          "paddle": 1,
+          "bricks": 0,
+          "all": 0
+        },
+        "32": {
+          "valid": 0,
+          "ball": 0,
+          "paddle": 1,
+          "bricks": 0,
+          "all": 0
+        }
+      }
+    },
+    {
+      "start": 75928,
+      "episode": 91,
+      "first_invalid": 11,
+      "through": {
+        "1": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "4": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "8": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "16": {
+          "valid": 0,
+          "ball": 0,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 0
+        },
+        "32": {
+          "valid": 0,
+          "ball": 0,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 0
+        }
+      }
+    },
+    {
+      "start": 75971,
+      "episode": 91,
+      "first_invalid": null,
+      "through": {
+        "1": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "4": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "8": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "16": {
+          "valid": 1,
+          "ball": 0,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 0
+        },
+        "32": {
+          "valid": 1,
+          "ball": 0,
+          "paddle": 0,
+          "bricks": 0,
+          "all": 0
+        }
+      }
+    },
+    {
+      "start": 104504,
+      "episode": 127,
+      "first_invalid": 13,
+      "through": {
+        "1": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "4": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "8": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "16": {
+          "valid": 0,
+          "ball": 0,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 0
+        },
+        "32": {
+          "valid": 0,
+          "ball": 0,
+          "paddle": 1,
+          "bricks": 0,
+          "all": 0
+        }
+      }
+    },
+    {
+      "start": 104612,
+      "episode": 127,
+      "first_invalid": 2,
+      "through": {
+        "1": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "4": {
+          "valid": 0,
+          "ball": 0,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 0
+        },
+        "8": {
+          "valid": 0,
+          "ball": 0,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 0
+        },
+        "16": {
+          "valid": 0,
+          "ball": 0,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 0
+        },
+        "32": {
+          "valid": 0,
+          "ball": 0,
+          "paddle": 0,
+          "bricks": 0,
+          "all": 0
+        }
+      }
+    },
+    {
+      "start": 104952,
+      "episode": 127,
+      "first_invalid": 8,
+      "through": {
+        "1": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "4": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "8": {
+          "valid": 0,
+          "ball": 0,
+          "paddle": 0,
+          "bricks": 1,
+          "all": 0
+        },
+        "16": {
+          "valid": 0,
+          "ball": 0,
+          "paddle": 0,
+          "bricks": 1,
+          "all": 0
+        },
+        "32": {
+          "valid": 0,
+          "ball": 0,
+          "paddle": 0,
+          "bricks": 0,
+          "all": 0
+        }
+      }
+    },
+    {
+      "start": 104975,
+      "episode": 127,
+      "first_invalid": 31,
+      "through": {
+        "1": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "4": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "8": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "16": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 0,
+          "bricks": 1,
+          "all": 0
+        },
+        "32": {
+          "valid": 0,
+          "ball": 0,
+          "paddle": 0,
+          "bricks": 0,
+          "all": 0
+        }
+      }
+    },
+    {
+      "start": 105070,
+      "episode": 127,
+      "first_invalid": 2,
+      "through": {
+        "1": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "4": {
+          "valid": 0,
+          "ball": 0,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 0
+        },
+        "8": {
+          "valid": 0,
+          "ball": 0,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 0
+        },
+        "16": {
+          "valid": 0,
+          "ball": 0,
+          "paddle": 1,
+          "bricks": 0,
+          "all": 0
+        },
+        "32": {
+          "valid": 0,
+          "ball": 0,
+          "paddle": 1,
+          "bricks": 0,
+          "all": 0
+        }
+      }
+    },
+    {
+      "start": 105088,
+      "episode": 127,
+      "first_invalid": 18,
+      "through": {
+        "1": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "4": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "8": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "16": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "32": {
+          "valid": 0,
+          "ball": 0,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 0
+        }
+      }
+    },
+    {
+      "start": 105155,
+      "episode": 127,
+      "first_invalid": null,
+      "through": {
+        "1": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "4": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "8": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "16": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "32": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 0,
+          "all": 0
+        }
+      }
+    },
+    {
+      "start": 133619,
+      "episode": 170,
+      "first_invalid": 13,
+      "through": {
+        "1": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "4": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "8": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "16": {
+          "valid": 0,
+          "ball": 0,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 0
+        },
+        "32": {
+          "valid": 0,
+          "ball": 0,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 0
+        }
+      }
+    },
+    {
+      "start": 133744,
+      "episode": 170,
+      "first_invalid": 26,
+      "through": {
+        "1": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "4": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "8": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "16": {
+          "valid": 1,
+          "ball": 0,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 0
+        },
+        "32": {
+          "valid": 0,
+          "ball": 0,
+          "paddle": 1,
+          "bricks": 0,
+          "all": 0
+        }
+      }
+    },
+    {
+      "start": 133768,
+      "episode": 170,
+      "first_invalid": 25,
+      "through": {
+        "1": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "4": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "8": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "16": {
+          "valid": 1,
+          "ball": 0,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 0
+        },
+        "32": {
+          "valid": 0,
+          "ball": 0,
+          "paddle": 1,
+          "bricks": 0,
+          "all": 0
+        }
+      }
+    },
+    {
+      "start": 133812,
+      "episode": 170,
+      "first_invalid": 16,
+      "through": {
+        "1": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "4": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "8": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "16": {
+          "valid": 0,
+          "ball": 0,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 0
+        },
+        "32": {
+          "valid": 0,
+          "ball": 0,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 0
+        }
+      }
+    },
+    {
+      "start": 142948,
+      "episode": 183,
+      "first_invalid": null,
+      "through": {
+        "1": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "4": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "8": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "16": {
+          "valid": 1,
+          "ball": 0,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 0
+        },
+        "32": {
+          "valid": 1,
+          "ball": 0,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 0
+        }
+      }
+    },
+    {
+      "start": 143109,
+      "episode": 183,
+      "first_invalid": 19,
+      "through": {
+        "1": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "4": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "8": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "16": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "32": {
+          "valid": 0,
+          "ball": 0,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 0
+        }
+      }
+    },
+    {
+      "start": 162375,
+      "episode": 203,
+      "first_invalid": 11,
+      "through": {
+        "1": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "4": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "8": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "16": {
+          "valid": 0,
+          "ball": 0,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 0
+        },
+        "32": {
+          "valid": 0,
+          "ball": 0,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 0
+        }
+      }
+    },
+    {
+      "start": 162376,
+      "episode": 203,
+      "first_invalid": 10,
+      "through": {
+        "1": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "4": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "8": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "16": {
+          "valid": 0,
+          "ball": 0,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 0
+        },
+        "32": {
+          "valid": 0,
+          "ball": 0,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 0
+        }
+      }
+    },
+    {
+      "start": 162386,
+      "episode": 203,
+      "first_invalid": 1,
+      "through": {
+        "1": {
+          "valid": 0,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "4": {
+          "valid": 0,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "8": {
+          "valid": 0,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "16": {
+          "valid": 0,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "32": {
+          "valid": 0,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        }
+      }
+    },
+    {
+      "start": 162755,
+      "episode": 203,
+      "first_invalid": null,
+      "through": {
+        "1": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "4": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "8": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "16": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "32": {
+          "valid": 1,
+          "ball": 0,
+          "paddle": 1,
+          "bricks": 0,
+          "all": 0
+        }
+      }
+    },
+    {
+      "start": 162921,
+      "episode": 203,
+      "first_invalid": null,
+      "through": {
+        "1": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "4": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "8": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "16": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "32": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        }
+      }
+    },
+    {
+      "start": 162968,
+      "episode": 203,
+      "first_invalid": null,
+      "through": {
+        "1": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "4": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "8": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "16": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "32": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 0,
+          "all": 0
+        }
+      }
+    },
+    {
+      "start": 183319,
+      "episode": 222,
+      "first_invalid": null,
+      "through": {
+        "1": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "4": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "8": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "16": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 0,
+          "bricks": 1,
+          "all": 0
+        },
+        "32": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 0,
+          "bricks": 1,
+          "all": 0
+        }
+      }
+    },
+    {
+      "start": 183352,
+      "episode": 222,
+      "first_invalid": null,
+      "through": {
+        "1": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "4": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "8": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "16": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "32": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        }
+      }
+    },
+    {
+      "start": 183360,
+      "episode": 222,
+      "first_invalid": null,
+      "through": {
+        "1": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "4": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "8": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "16": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "32": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        }
+      }
+    },
+    {
+      "start": 183546,
+      "episode": 222,
+      "first_invalid": 10,
+      "through": {
+        "1": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "4": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "8": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 0,
+          "bricks": 1,
+          "all": 0
+        },
+        "16": {
+          "valid": 0,
+          "ball": 0,
+          "paddle": 0,
+          "bricks": 1,
+          "all": 0
+        },
+        "32": {
+          "valid": 0,
+          "ball": 0,
+          "paddle": 0,
+          "bricks": 0,
+          "all": 0
+        }
+      }
+    },
+    {
+      "start": 183611,
+      "episode": 222,
+      "first_invalid": 24,
+      "through": {
+        "1": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "4": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "8": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "16": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "32": {
+          "valid": 0,
+          "ball": 0,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 0
+        }
+      }
+    },
+    {
+      "start": 183665,
+      "episode": 222,
+      "first_invalid": 21,
+      "through": {
+        "1": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "4": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "8": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "16": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "32": {
+          "valid": 0,
+          "ball": 0,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 0
+        }
+      }
+    },
+    {
+      "start": 183670,
+      "episode": 222,
+      "first_invalid": 17,
+      "through": {
+        "1": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "4": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "8": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "16": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "32": {
+          "valid": 0,
+          "ball": 0,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 0
+        }
+      }
+    },
+    {
+      "start": 183857,
+      "episode": 222,
+      "first_invalid": null,
+      "through": {
+        "1": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "4": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "8": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "16": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "32": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        }
+      }
+    },
+    {
+      "start": 226807,
+      "episode": 274,
+      "first_invalid": null,
+      "through": {
+        "1": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "4": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "8": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "16": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "32": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        }
+      }
+    },
+    {
+      "start": 226809,
+      "episode": 274,
+      "first_invalid": null,
+      "through": {
+        "1": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "4": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "8": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "16": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "32": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        }
+      }
+    },
+    {
+      "start": 227006,
+      "episode": 274,
+      "first_invalid": null,
+      "through": {
+        "1": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "4": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "8": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "16": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "32": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        }
+      }
+    },
+    {
+      "start": 253644,
+      "episode": 306,
+      "first_invalid": 17,
+      "through": {
+        "1": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "4": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "8": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "16": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "32": {
+          "valid": 0,
+          "ball": 0,
+          "paddle": 1,
+          "bricks": 0,
+          "all": 0
+        }
+      }
+    },
+    {
+      "start": 253758,
+      "episode": 306,
+      "first_invalid": 27,
+      "through": {
+        "1": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "4": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "8": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "16": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "32": {
+          "valid": 0,
+          "ball": 0,
+          "paddle": 0,
+          "bricks": 1,
+          "all": 0
+        }
+      }
+    },
+    {
+      "start": 253766,
+      "episode": 306,
+      "first_invalid": 20,
+      "through": {
+        "1": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "4": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "8": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "16": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "32": {
+          "valid": 0,
+          "ball": 0,
+          "paddle": 0,
+          "bricks": 1,
+          "all": 0
+        }
+      }
+    },
+    {
+      "start": 254129,
+      "episode": 306,
+      "first_invalid": null,
+      "through": {
+        "1": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "4": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "8": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "16": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "32": {
+          "valid": 1,
+          "ball": 0,
+          "paddle": 1,
+          "bricks": 0,
+          "all": 0
+        }
+      }
+    },
+    {
+      "start": 275865,
+      "episode": 337,
+      "first_invalid": null,
+      "through": {
+        "1": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "4": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "8": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "16": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "32": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        }
+      }
+    },
+    {
+      "start": 275981,
+      "episode": 337,
+      "first_invalid": null,
+      "through": {
+        "1": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "4": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "8": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 0,
+          "all": 0
+        },
+        "16": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 0,
+          "all": 0
+        },
+        "32": {
+          "valid": 1,
+          "ball": 0,
+          "paddle": 1,
+          "bricks": 0,
+          "all": 0
+        }
+      }
+    },
+    {
+      "start": 276075,
+      "episode": 337,
+      "first_invalid": 32,
+      "through": {
+        "1": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "4": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "8": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "16": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 0,
+          "all": 0
+        },
+        "32": {
+          "valid": 0,
+          "ball": 0,
+          "paddle": 1,
+          "bricks": 0,
+          "all": 0
+        }
+      }
+    },
+    {
+      "start": 276211,
+      "episode": 337,
+      "first_invalid": 3,
+      "through": {
+        "1": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "4": {
+          "valid": 0,
+          "ball": 0,
+          "paddle": 0,
+          "bricks": 1,
+          "all": 0
+        },
+        "8": {
+          "valid": 0,
+          "ball": 0,
+          "paddle": 0,
+          "bricks": 1,
+          "all": 0
+        },
+        "16": {
+          "valid": 0,
+          "ball": 0,
+          "paddle": 0,
+          "bricks": 1,
+          "all": 0
+        },
+        "32": {
+          "valid": 0,
+          "ball": 0,
+          "paddle": 0,
+          "bricks": 0,
+          "all": 0
+        }
+      }
+    }
+  ],
+  "simulator_cases": [
+    {
+      "start": 19967,
+      "episode": 23,
+      "first_invalid": null,
+      "through": {
+        "1": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "4": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "8": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "16": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "32": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        }
+      }
+    },
+    {
+      "start": 19987,
+      "episode": 23,
+      "first_invalid": null,
+      "through": {
+        "1": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "4": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "8": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "16": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "32": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        }
+      }
+    },
+    {
+      "start": 20022,
+      "episode": 23,
+      "first_invalid": null,
+      "through": {
+        "1": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "4": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "8": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "16": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "32": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        }
+      }
+    },
+    {
+      "start": 20045,
+      "episode": 23,
+      "first_invalid": null,
+      "through": {
+        "1": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "4": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "8": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "16": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "32": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        }
+      }
+    },
+    {
+      "start": 20154,
+      "episode": 23,
+      "first_invalid": 13,
+      "through": {
+        "1": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "4": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "8": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "16": {
+          "valid": 0,
+          "ball": 0,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 0
+        },
+        "32": {
+          "valid": 0,
+          "ball": 0,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 0
+        }
+      }
+    },
+    {
+      "start": 20346,
+      "episode": 23,
+      "first_invalid": null,
+      "through": {
+        "1": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "4": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "8": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "16": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "32": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        }
+      }
+    },
+    {
+      "start": 20422,
+      "episode": 23,
+      "first_invalid": 4,
+      "through": {
+        "1": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "4": {
+          "valid": 0,
+          "ball": 0,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 0
+        },
+        "8": {
+          "valid": 0,
+          "ball": 0,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 0
+        },
+        "16": {
+          "valid": 0,
+          "ball": 0,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 0
+        },
+        "32": {
+          "valid": 0,
+          "ball": 0,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 0
+        }
+      }
+    },
+    {
+      "start": 20798,
+      "episode": 23,
+      "first_invalid": null,
+      "through": {
+        "1": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "4": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "8": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "16": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "32": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        }
+      }
+    },
+    {
+      "start": 22487,
+      "episode": 24,
+      "first_invalid": 9,
+      "through": {
+        "1": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "4": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "8": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "16": {
+          "valid": 0,
+          "ball": 0,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 0
+        },
+        "32": {
+          "valid": 0,
+          "ball": 0,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 0
+        }
+      }
+    },
+    {
+      "start": 22495,
+      "episode": 24,
+      "first_invalid": 1,
+      "through": {
+        "1": {
+          "valid": 0,
+          "ball": 0,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 0
+        },
+        "4": {
+          "valid": 0,
+          "ball": 0,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 0
+        },
+        "8": {
+          "valid": 0,
+          "ball": 0,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 0
+        },
+        "16": {
+          "valid": 0,
+          "ball": 0,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 0
+        },
+        "32": {
+          "valid": 0,
+          "ball": 0,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 0
+        }
+      }
+    },
+    {
+      "start": 22509,
+      "episode": 24,
+      "first_invalid": null,
+      "through": {
+        "1": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "4": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "8": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "16": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "32": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        }
+      }
+    },
+    {
+      "start": 22703,
+      "episode": 24,
+      "first_invalid": null,
+      "through": {
+        "1": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "4": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "8": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "16": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "32": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        }
+      }
+    },
+    {
+      "start": 22712,
+      "episode": 24,
+      "first_invalid": null,
+      "through": {
+        "1": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "4": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "8": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "16": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "32": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        }
+      }
+    },
+    {
+      "start": 22926,
+      "episode": 24,
+      "first_invalid": null,
+      "through": {
+        "1": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "4": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "8": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "16": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "32": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        }
+      }
+    },
+    {
+      "start": 22977,
+      "episode": 24,
+      "first_invalid": null,
+      "through": {
+        "1": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "4": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "8": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "16": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "32": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        }
+      }
+    },
+    {
+      "start": 23041,
+      "episode": 24,
+      "first_invalid": null,
+      "through": {
+        "1": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "4": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "8": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "16": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "32": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        }
+      }
+    },
+    {
+      "start": 23379,
+      "episode": 24,
+      "first_invalid": 15,
+      "through": {
+        "1": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "4": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "8": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "16": {
+          "valid": 0,
+          "ball": 0,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 0
+        },
+        "32": {
+          "valid": 0,
+          "ball": 0,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 0
+        }
+      }
+    },
+    {
+      "start": 47266,
+      "episode": 55,
+      "first_invalid": null,
+      "through": {
+        "1": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "4": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "8": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "16": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "32": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        }
+      }
+    },
+    {
+      "start": 47284,
+      "episode": 55,
+      "first_invalid": null,
+      "through": {
+        "1": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "4": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "8": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "16": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "32": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        }
+      }
+    },
+    {
+      "start": 47293,
+      "episode": 55,
+      "first_invalid": null,
+      "through": {
+        "1": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "4": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "8": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "16": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "32": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        }
+      }
+    },
+    {
+      "start": 47395,
+      "episode": 55,
+      "first_invalid": null,
+      "through": {
+        "1": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "4": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "8": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "16": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "32": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        }
+      }
+    },
+    {
+      "start": 47571,
+      "episode": 55,
+      "first_invalid": null,
+      "through": {
+        "1": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "4": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "8": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "16": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "32": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        }
+      }
+    },
+    {
+      "start": 47607,
+      "episode": 55,
+      "first_invalid": 20,
+      "through": {
+        "1": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "4": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "8": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "16": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "32": {
+          "valid": 0,
+          "ball": 0,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 0
+        }
+      }
+    },
+    {
+      "start": 49585,
+      "episode": 56,
+      "first_invalid": null,
+      "through": {
+        "1": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "4": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "8": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "16": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "32": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        }
+      }
+    },
+    {
+      "start": 49588,
+      "episode": 56,
+      "first_invalid": null,
+      "through": {
+        "1": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "4": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "8": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "16": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "32": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        }
+      }
+    },
+    {
+      "start": 49638,
+      "episode": 56,
+      "first_invalid": null,
+      "through": {
+        "1": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "4": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "8": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "16": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "32": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        }
+      }
+    },
+    {
+      "start": 49653,
+      "episode": 56,
+      "first_invalid": null,
+      "through": {
+        "1": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "4": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "8": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "16": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "32": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        }
+      }
+    },
+    {
+      "start": 49983,
+      "episode": 56,
+      "first_invalid": 15,
+      "through": {
+        "1": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "4": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "8": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "16": {
+          "valid": 0,
+          "ball": 0,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 0
+        },
+        "32": {
+          "valid": 0,
+          "ball": 0,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 0
+        }
+      }
+    },
+    {
+      "start": 50001,
+      "episode": 56,
+      "first_invalid": 21,
+      "through": {
+        "1": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "4": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "8": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "16": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "32": {
+          "valid": 0,
+          "ball": 0,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 0
+        }
+      }
+    },
+    {
+      "start": 50106,
+      "episode": 56,
+      "first_invalid": 18,
+      "through": {
+        "1": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "4": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "8": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "16": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "32": {
+          "valid": 0,
+          "ball": 0,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 0
+        }
+      }
+    },
+    {
+      "start": 53070,
+      "episode": 65,
+      "first_invalid": null,
+      "through": {
+        "1": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "4": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "8": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "16": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "32": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        }
+      }
+    },
+    {
+      "start": 53121,
+      "episode": 65,
+      "first_invalid": null,
+      "through": {
+        "1": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "4": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "8": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "16": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "32": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        }
+      }
+    },
+    {
+      "start": 53167,
+      "episode": 65,
+      "first_invalid": null,
+      "through": {
+        "1": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "4": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "8": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "16": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "32": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        }
+      }
+    },
+    {
+      "start": 53202,
+      "episode": 65,
+      "first_invalid": null,
+      "through": {
+        "1": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "4": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "8": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "16": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "32": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        }
+      }
+    },
+    {
+      "start": 63130,
+      "episode": 69,
+      "first_invalid": null,
+      "through": {
+        "1": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "4": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "8": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "16": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "32": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        }
+      }
+    },
+    {
+      "start": 63165,
+      "episode": 69,
+      "first_invalid": null,
+      "through": {
+        "1": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "4": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "8": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "16": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "32": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        }
+      }
+    },
+    {
+      "start": 63295,
+      "episode": 69,
+      "first_invalid": 20,
+      "through": {
+        "1": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "4": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "8": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "16": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "32": {
+          "valid": 0,
+          "ball": 0,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 0
+        }
+      }
+    },
+    {
+      "start": 63298,
+      "episode": 69,
+      "first_invalid": 17,
+      "through": {
+        "1": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "4": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "8": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "16": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "32": {
+          "valid": 0,
+          "ball": 0,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 0
+        }
+      }
+    },
+    {
+      "start": 63365,
+      "episode": 69,
+      "first_invalid": null,
+      "through": {
+        "1": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "4": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "8": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "16": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "32": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        }
+      }
+    },
+    {
+      "start": 63399,
+      "episode": 69,
+      "first_invalid": 11,
+      "through": {
+        "1": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "4": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "8": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "16": {
+          "valid": 0,
+          "ball": 0,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 0
+        },
+        "32": {
+          "valid": 0,
+          "ball": 0,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 0
+        }
+      }
+    },
+    {
+      "start": 63973,
+      "episode": 69,
+      "first_invalid": null,
+      "through": {
+        "1": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "4": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "8": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "16": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "32": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        }
+      }
+    },
+    {
+      "start": 64027,
+      "episode": 69,
+      "first_invalid": null,
+      "through": {
+        "1": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "4": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "8": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "16": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "32": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        }
+      }
+    },
+    {
+      "start": 64095,
+      "episode": 69,
+      "first_invalid": null,
+      "through": {
+        "1": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "4": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "8": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "16": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "32": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        }
+      }
+    },
+    {
+      "start": 64107,
+      "episode": 69,
+      "first_invalid": 22,
+      "through": {
+        "1": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "4": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "8": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "16": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "32": {
+          "valid": 0,
+          "ball": 0,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 0
+        }
+      }
+    },
+    {
+      "start": 64183,
+      "episode": 69,
+      "first_invalid": null,
+      "through": {
+        "1": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "4": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "8": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "16": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "32": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        }
+      }
+    },
+    {
+      "start": 64190,
+      "episode": 69,
+      "first_invalid": null,
+      "through": {
+        "1": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "4": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "8": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "16": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "32": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        }
+      }
+    },
+    {
+      "start": 66390,
+      "episode": 74,
+      "first_invalid": null,
+      "through": {
+        "1": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "4": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "8": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "16": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "32": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        }
+      }
+    },
+    {
+      "start": 66398,
+      "episode": 74,
+      "first_invalid": null,
+      "through": {
+        "1": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "4": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "8": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "16": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "32": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        }
+      }
+    },
+    {
+      "start": 66796,
+      "episode": 74,
+      "first_invalid": null,
+      "through": {
+        "1": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "4": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "8": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "16": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "32": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        }
+      }
+    },
+    {
+      "start": 68250,
+      "episode": 82,
+      "first_invalid": null,
+      "through": {
+        "1": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "4": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "8": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "16": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "32": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        }
+      }
+    },
+    {
+      "start": 68339,
+      "episode": 82,
+      "first_invalid": null,
+      "through": {
+        "1": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "4": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "8": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "16": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "32": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        }
+      }
+    },
+    {
+      "start": 68418,
+      "episode": 82,
+      "first_invalid": null,
+      "through": {
+        "1": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "4": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "8": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "16": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "32": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        }
+      }
+    },
+    {
+      "start": 68421,
+      "episode": 82,
+      "first_invalid": null,
+      "through": {
+        "1": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "4": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "8": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "16": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "32": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        }
+      }
+    },
+    {
+      "start": 68700,
+      "episode": 82,
+      "first_invalid": null,
+      "through": {
+        "1": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "4": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "8": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "16": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "32": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        }
+      }
+    },
+    {
+      "start": 74149,
+      "episode": 90,
+      "first_invalid": null,
+      "through": {
+        "1": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "4": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "8": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "16": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "32": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        }
+      }
+    },
+    {
+      "start": 74372,
+      "episode": 90,
+      "first_invalid": null,
+      "through": {
+        "1": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "4": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "8": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "16": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "32": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        }
+      }
+    },
+    {
+      "start": 75928,
+      "episode": 91,
+      "first_invalid": null,
+      "through": {
+        "1": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "4": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "8": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "16": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "32": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        }
+      }
+    },
+    {
+      "start": 75971,
+      "episode": 91,
+      "first_invalid": null,
+      "through": {
+        "1": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "4": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "8": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "16": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "32": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        }
+      }
+    },
+    {
+      "start": 104504,
+      "episode": 127,
+      "first_invalid": null,
+      "through": {
+        "1": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "4": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "8": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "16": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "32": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        }
+      }
+    },
+    {
+      "start": 104612,
+      "episode": 127,
+      "first_invalid": null,
+      "through": {
+        "1": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "4": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "8": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "16": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "32": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        }
+      }
+    },
+    {
+      "start": 104952,
+      "episode": 127,
+      "first_invalid": null,
+      "through": {
+        "1": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "4": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "8": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "16": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "32": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        }
+      }
+    },
+    {
+      "start": 104975,
+      "episode": 127,
+      "first_invalid": null,
+      "through": {
+        "1": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "4": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "8": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "16": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "32": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        }
+      }
+    },
+    {
+      "start": 105070,
+      "episode": 127,
+      "first_invalid": null,
+      "through": {
+        "1": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "4": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "8": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "16": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "32": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        }
+      }
+    },
+    {
+      "start": 105088,
+      "episode": 127,
+      "first_invalid": null,
+      "through": {
+        "1": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "4": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "8": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "16": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "32": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        }
+      }
+    },
+    {
+      "start": 105155,
+      "episode": 127,
+      "first_invalid": null,
+      "through": {
+        "1": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "4": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "8": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "16": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "32": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        }
+      }
+    },
+    {
+      "start": 133619,
+      "episode": 170,
+      "first_invalid": 13,
+      "through": {
+        "1": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "4": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "8": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "16": {
+          "valid": 0,
+          "ball": 0,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 0
+        },
+        "32": {
+          "valid": 0,
+          "ball": 0,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 0
+        }
+      }
+    },
+    {
+      "start": 133744,
+      "episode": 170,
+      "first_invalid": null,
+      "through": {
+        "1": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "4": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "8": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "16": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "32": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        }
+      }
+    },
+    {
+      "start": 133768,
+      "episode": 170,
+      "first_invalid": null,
+      "through": {
+        "1": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "4": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "8": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "16": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "32": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        }
+      }
+    },
+    {
+      "start": 133812,
+      "episode": 170,
+      "first_invalid": null,
+      "through": {
+        "1": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "4": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "8": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "16": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "32": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        }
+      }
+    },
+    {
+      "start": 142948,
+      "episode": 183,
+      "first_invalid": null,
+      "through": {
+        "1": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "4": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "8": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "16": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "32": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        }
+      }
+    },
+    {
+      "start": 143109,
+      "episode": 183,
+      "first_invalid": null,
+      "through": {
+        "1": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "4": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "8": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "16": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "32": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        }
+      }
+    },
+    {
+      "start": 162375,
+      "episode": 203,
+      "first_invalid": 11,
+      "through": {
+        "1": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "4": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "8": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "16": {
+          "valid": 0,
+          "ball": 0,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 0
+        },
+        "32": {
+          "valid": 0,
+          "ball": 0,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 0
+        }
+      }
+    },
+    {
+      "start": 162376,
+      "episode": 203,
+      "first_invalid": 10,
+      "through": {
+        "1": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "4": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "8": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "16": {
+          "valid": 0,
+          "ball": 0,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 0
+        },
+        "32": {
+          "valid": 0,
+          "ball": 0,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 0
+        }
+      }
+    },
+    {
+      "start": 162386,
+      "episode": 203,
+      "first_invalid": 1,
+      "through": {
+        "1": {
+          "valid": 0,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "4": {
+          "valid": 0,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "8": {
+          "valid": 0,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "16": {
+          "valid": 0,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "32": {
+          "valid": 0,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        }
+      }
+    },
+    {
+      "start": 162755,
+      "episode": 203,
+      "first_invalid": null,
+      "through": {
+        "1": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "4": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "8": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "16": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "32": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        }
+      }
+    },
+    {
+      "start": 162921,
+      "episode": 203,
+      "first_invalid": null,
+      "through": {
+        "1": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "4": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "8": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "16": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "32": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        }
+      }
+    },
+    {
+      "start": 162968,
+      "episode": 203,
+      "first_invalid": null,
+      "through": {
+        "1": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "4": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "8": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "16": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "32": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        }
+      }
+    },
+    {
+      "start": 183319,
+      "episode": 222,
+      "first_invalid": null,
+      "through": {
+        "1": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "4": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "8": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "16": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "32": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        }
+      }
+    },
+    {
+      "start": 183352,
+      "episode": 222,
+      "first_invalid": null,
+      "through": {
+        "1": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "4": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "8": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "16": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "32": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        }
+      }
+    },
+    {
+      "start": 183360,
+      "episode": 222,
+      "first_invalid": null,
+      "through": {
+        "1": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "4": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "8": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "16": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "32": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        }
+      }
+    },
+    {
+      "start": 183546,
+      "episode": 222,
+      "first_invalid": null,
+      "through": {
+        "1": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "4": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "8": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "16": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "32": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        }
+      }
+    },
+    {
+      "start": 183611,
+      "episode": 222,
+      "first_invalid": null,
+      "through": {
+        "1": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "4": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "8": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "16": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "32": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        }
+      }
+    },
+    {
+      "start": 183665,
+      "episode": 222,
+      "first_invalid": null,
+      "through": {
+        "1": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "4": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "8": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "16": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "32": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        }
+      }
+    },
+    {
+      "start": 183670,
+      "episode": 222,
+      "first_invalid": null,
+      "through": {
+        "1": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "4": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "8": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "16": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "32": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        }
+      }
+    },
+    {
+      "start": 183857,
+      "episode": 222,
+      "first_invalid": null,
+      "through": {
+        "1": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "4": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "8": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "16": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "32": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        }
+      }
+    },
+    {
+      "start": 226807,
+      "episode": 274,
+      "first_invalid": null,
+      "through": {
+        "1": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "4": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "8": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "16": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "32": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        }
+      }
+    },
+    {
+      "start": 226809,
+      "episode": 274,
+      "first_invalid": null,
+      "through": {
+        "1": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "4": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "8": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "16": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "32": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        }
+      }
+    },
+    {
+      "start": 227006,
+      "episode": 274,
+      "first_invalid": null,
+      "through": {
+        "1": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "4": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "8": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "16": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "32": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        }
+      }
+    },
+    {
+      "start": 253644,
+      "episode": 306,
+      "first_invalid": null,
+      "through": {
+        "1": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "4": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "8": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "16": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "32": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        }
+      }
+    },
+    {
+      "start": 253758,
+      "episode": 306,
+      "first_invalid": null,
+      "through": {
+        "1": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "4": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "8": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "16": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "32": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        }
+      }
+    },
+    {
+      "start": 253766,
+      "episode": 306,
+      "first_invalid": null,
+      "through": {
+        "1": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "4": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "8": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "16": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "32": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        }
+      }
+    },
+    {
+      "start": 254129,
+      "episode": 306,
+      "first_invalid": null,
+      "through": {
+        "1": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "4": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "8": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "16": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "32": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        }
+      }
+    },
+    {
+      "start": 275865,
+      "episode": 337,
+      "first_invalid": null,
+      "through": {
+        "1": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "4": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "8": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "16": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "32": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        }
+      }
+    },
+    {
+      "start": 275981,
+      "episode": 337,
+      "first_invalid": null,
+      "through": {
+        "1": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "4": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "8": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "16": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "32": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        }
+      }
+    },
+    {
+      "start": 276075,
+      "episode": 337,
+      "first_invalid": 32,
+      "through": {
+        "1": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "4": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "8": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "16": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "32": {
+          "valid": 0,
+          "ball": 0,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 0
+        }
+      }
+    },
+    {
+      "start": 276211,
+      "episode": 337,
+      "first_invalid": null,
+      "through": {
+        "1": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "4": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "8": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "16": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        },
+        "32": {
+          "valid": 1,
+          "ball": 1,
+          "paddle": 1,
+          "bricks": 1,
+          "all": 1
+        }
+      }
+    }
+  ]
+}
